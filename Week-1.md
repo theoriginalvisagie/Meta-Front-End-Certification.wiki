@@ -116,3 +116,41 @@ To open the tools you can press the ```f12``` key on your keyboard. There are mu
 
 One can edit the contents of a web page by modifying the text in the _Elements_ tab. This does not change the content on the server, but rather on your device. As soon as you reload the page, the original content will re-appear. 
 
+## Frameworks & Libraries:
+
+Frameworks and Libraries have been built to speed up the development process. In most cases they have all ready solved the issues you are facing, all you need to do is implement them. 
+
+Libraries are re-usable pieces of code, purposely built to to provide a specific functionality. A simple example is to validate an email address. Email address use a variety of technical specifications and it becomes impossible to read through and implement all those specifications by yourself. This is where a _library_ comes in handy, all the tech specs that you need are contained within a library. All you need to do is use it.
+
+Frameworks provide a structure for you to build your application with. You can see it as a blueprint to your app. You add your own code to implement the functionality of the application. 
+
+Frameworks use a multitude of libraries. You can also use different libraries to the ones within your framework.
+
+![Screenshot 2022-11-24 212626](https://user-images.githubusercontent.com/67701001/203854126-57f5555b-3d25-4797-a59c-6c178bb83dd6.png)
+
+![Screenshot 2022-11-24 212735](https://user-images.githubusercontent.com/67701001/203854221-32cbbd29-89ac-4712-8589-d3ac4dc1b67a.png)
+
+Frameworks:
+| Advantages | Disadvantages |
+| ---------- | ------------- |
+| Time Saving | Structure Constraints |
+| Structure | Compatibility |
+| Best Practice | |
+
+Libraries:
+| Advantages | Disadvantages |
+| ---------- | ------------- |
+| Replace Libraries | Selecting Library Set |
+| | Compatibility |
+
+## API's & Services:
+
+API stands for Application Programming Interface. It is a set of functions and features for creating applications that access the features or data of an operating system. 
+
+Some common API's are Browser API, REST API and Sensor-Based API.
+
+API's are often the bridge between different components or systems.
+
+![Screenshot 2022-11-24 213357](https://user-images.githubusercontent.com/67701001/203854748-b17c9f6f-525f-45c0-9ef8-9997ea9b8da1.png)
+
+A REST (representational state transfer) API helps build highly efficient API's. A main function is to send and receive data to and from a centralized database.
