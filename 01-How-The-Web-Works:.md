@@ -32,9 +32,9 @@ One does not need specialized hardware to get a website on the internet.
 Web hosting is a service where you place your content and files on a server. Hosting companies provide 24/7 uptime.
 
 There are a couple of different types of hosting:
- - Shared Hosting:
- - Virtual Private Hosting:
- - Dedicated Hosting
- - Cloud Hosting
+ - Shared Hosting: Cheapest, share a server with other websites.
+ - Virtual Private Hosting: Dedicated hardware fixed per VPS instance.
+ - Dedicated Hosting: One server dedicated to you.
+ - Cloud Hosting: Run in a cloud environment spread across multiple servers.
 ![Screenshot 2022-11-24 201037](https://user-images.githubusercontent.com/67701001/203846052-e4780e4b-bc3e-4935-a5a1-02ee6106fa2a.png)
 
