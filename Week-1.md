@@ -81,6 +81,12 @@ There are 5 groups of status codes, they are grouped by the first number of the 
 
 HTTPS is the secure version of HTTP. It uses encryption to communicate to and from the server and browser. Before the content is sent it gets encrypted. 
 
+# HTML, CSS & JavaScript
+Most websites are made up of HTML, CSS and JavaScript. Generally speaking they are 3 separate files:
+ - index.html: Structure of the page.
+ - style.css: style of the page/elements.
+ - script.js: functionality of the website.
 
+![Screenshot 2022-11-24 205020](https://user-images.githubusercontent.com/67701001/203850160-b1fabb76-c9f6-429a-8658-99fd8df8b73c.png)
 
-
+With all three files linked together, your web app is fully functional.
