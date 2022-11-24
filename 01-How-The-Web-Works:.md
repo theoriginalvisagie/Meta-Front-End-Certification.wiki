@@ -26,7 +26,15 @@ A browser is software that you use to access the internet. It sends a request to
 The browser and server communicate using HTTP(Hyper Text Transfer Protocol)
 ![Screenshot 2022-11-24 200616](https://user-images.githubusercontent.com/67701001/203845722-3b502a1a-b5a0-4050-a891-899a67e0cef7.png)
 
+# Web Hosting:
+One does not need specialized hardware to get a website on the internet.
 
+Web hosting is a service where you place your content and files on a server. Hosting companies provide 24/7 uptime.
 
-
+There are a couple of different types of hosting:
+ - Shared Hosting:
+ - Virtual Private Hosting:
+ - Dedicated Hosting
+ - Cloud Hosting
+![Screenshot 2022-11-24 201037](https://user-images.githubusercontent.com/67701001/203846052-e4780e4b-bc3e-4935-a5a1-02ee6106fa2a.png)
 
