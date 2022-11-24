@@ -81,7 +81,7 @@ There are 5 groups of status codes, they are grouped by the first number of the 
 
 HTTPS is the secure version of HTTP. It uses encryption to communicate to and from the server and browser. Before the content is sent it gets encrypted. 
 
-# HTML, CSS & JavaScript
+## HTML, CSS & JavaScript
 Most websites are made up of HTML, CSS and JavaScript. Generally speaking they are 3 separate files:
  - index.html: Structure of the page.
  - style.css: style of the page/elements.
@@ -91,4 +91,28 @@ Most websites are made up of HTML, CSS and JavaScript. Generally speaking they a
 
 With all three files linked together, your web app is fully functional.
 
-##
+## Webpages, Websites & Web Apps:
+
+A webpage is usually a single page made up of HTML, CSS and JavaScript. It Displays content in your browser.
+
+A Website is a collection of webpages being displayed on the internet. If all the pages exist under the same domain name then they are considered as a website.
+
+A Web App get's confused with a website, the key difference is the level of interactivity. A web app is way more interactive than a website.
+
+## Developer Tools:
+
+We can inspect what is going wring in our code by using the developer tools within your browser. 
+
+To open the tools you can press the ```f12``` key on your keyboard. There are multiple tabs that pop up in your developer tools.
+
+![Screenshot 2022-11-24 211123](https://user-images.githubusercontent.com/67701001/203852262-2622937b-a8a7-4654-99a0-5c1c7796ce58.png)
+
+ - Console: Outputs JS logs and error
+ - Sources: All content for the current page.
+ - Network: Inspect the timeline and details of http requests and responses for the web page
+ - Performance: Shows what the web browser is doing over time
+ - Memory: Displays the parts of your code that are consuming the most resources
+ - Elements: Use this tab to inspect the documents, HTML elements and their properties
+
+One can edit the contents of a web page by modifying the text in the _Elements_ tab. This does not change the content on the server, but rather on your device. As soon as you reload the page, the original content will re-appear. 
+
