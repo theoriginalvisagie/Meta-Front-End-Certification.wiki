@@ -20,10 +20,12 @@ When a copy of the webpage is sent to your computer, the code is executed in seq
 
 # What is a web browser?
 A browser is software that you use to access the internet. It sends a request to a server which then returns a response that your browser then displays on your screen.
-![Screenshot 2022-11-24 195438](https://user-images.githubusercontent.com/67701001/203845423-73ffade5-7f86-48bb-9716-8db4e41efe44.png)
+![Screenshot 2022-11-24 200502](https://user-images.githubusercontent.com/67701001/203845709-50c3f065-14c8-401c-af27-d47fdbf5807a.png)
+
 
 The browser and server communicate using HTTP(Hyper Text Transfer Protocol)
-![Screenshot 2022-11-24 195438](https://user-images.githubusercontent.com/67701001/203845581-925ab3b0-48d2-40ac-849f-782071ce52a8.png)
+![Screenshot 2022-11-24 200616](https://user-images.githubusercontent.com/67701001/203845722-3b502a1a-b5a0-4050-a891-899a67e0cef7.png)
+
 
 
 
