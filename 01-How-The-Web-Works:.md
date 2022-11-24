@@ -1,0 +1,19 @@
+# How The Internet Works:
+
+Two or more devices are connect to one another either by means of wired or wireless connection. This is called a network. An issue that arises is that every device needs to be connected to every other device. We eliminate this by using a switch, it connects multiple device to one another and switches can connect to switches, this is called an _inter connected network_ or the **internet**.
+
+## Servers:
+Servers provide the content that we see and consume on our devices every day. It provides a serves to a user/client. These servers are stored inside data centers with hundreds of other servers. Servers are purposely built. A server that has to store images will be built different to a server that needs to store plain text.
+
+The focus point is a webserver, they have many different functionalities as seen below:
+![Screenshot 2022-11-24 195438](https://user-images.githubusercontent.com/67701001/203844181-51a4f2fd-06e5-4ec1-b189-b3263f06dbb5.png)
+
+Another function of a web server is to handle a web request. When you open a browser and type in the address to a website this get's sent to the server via a web request and returns the website you are trying to access.
+
+## What are websites?
+Websites are a way to store information _online_ that can be accessed from any where around the world. A web page is just a text document. Developers use more sophisticated tool to work with web pages. The three main technologies are:
+ - HTML: Structures the content
+ - CSS: Colors and Style
+ - JavaScript: Dictates user interactions
+
+## What is a web browser?
