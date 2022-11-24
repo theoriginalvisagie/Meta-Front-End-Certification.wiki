@@ -153,4 +153,6 @@ API's are often the bridge between different components or systems.
 
 ![Screenshot 2022-11-24 213357](https://user-images.githubusercontent.com/67701001/203854748-b17c9f6f-525f-45c0-9ef8-9997ea9b8da1.png)
 
-A REST (representational state transfer) API helps build highly efficient API's. A main function is to send and receive data to and from a centralized database.
+A REST (representational state transfer) API helps build highly efficient API's. A main function is to send and receive data to and from a centralized database. They are designed to provide the data backbone for a web client like a web page or mobile app.
+
+These API's use endpoints to specify how different resources can be accessed. The endpoint is built into the URL when accessing the API. Once the endpoint is hit, the API performs whatever service side processing is needed to build the response. 
