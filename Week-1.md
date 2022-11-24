@@ -1,8 +1,9 @@
-# How The Internet Works:
+# How The Web Works:
+## How The Internet Works:
 
 Two or more devices are connect to one another either by means of wired or wireless connection. This is called a network. An issue that arises is that every device needs to be connected to every other device. We eliminate this by using a switch, it connects multiple device to one another and switches can connect to switches, this is called an _inter connected network_ or the **internet**.
 
-# Servers:
+## Servers:
 Servers provide the content that we see and consume on our devices every day. It provides a serves to a user/client. These servers are stored inside data centers with hundreds of other servers. Servers are purposely built. A server that has to store images will be built different to a server that needs to store plain text.
 
 The focus point is a webserver, they have many different functionalities as seen below:
@@ -10,7 +11,7 @@ The focus point is a webserver, they have many different functionalities as seen
 
 Another function of a web server is to handle a web request. When you open a browser and type in the address to a website this get's sent to the server via a web request and returns the website you are trying to access.
 
-# What are websites?
+## What are websites?
 Websites are a way to store information _online_ that can be accessed from any where around the world. A web page is just a text document. Developers use more sophisticated tool to work with web pages. The three main technologies are:
  - HTML: Structures the content
  - CSS: Colors and Style
@@ -18,7 +19,7 @@ Websites are a way to store information _online_ that can be accessed from any w
 
 When a copy of the webpage is sent to your computer, the code is executed in sequential order, from first to last. The browser creates the building blocks(_page rendering_). 
 
-# What is a web browser?
+## What is a web browser?
 A browser is software that you use to access the internet. It sends a request to a server which then returns a response that your browser then displays on your screen.
 ![Screenshot 2022-11-24 200502](https://user-images.githubusercontent.com/67701001/203845709-50c3f065-14c8-401c-af27-d47fdbf5807a.png)
 
@@ -26,7 +27,7 @@ A browser is software that you use to access the internet. It sends a request to
 The browser and server communicate using HTTP(Hyper Text Transfer Protocol)
 ![Screenshot 2022-11-24 200616](https://user-images.githubusercontent.com/67701001/203845722-3b502a1a-b5a0-4050-a891-899a67e0cef7.png)
 
-# Web Hosting:
+## Web Hosting:
 One does not need specialized hardware to get a website on the internet.
 
 Web hosting is a service where you place your content and files on a server. Hosting companies provide 24/7 uptime.
@@ -38,3 +39,15 @@ There are a couple of different types of hosting:
  - Cloud Hosting: Run in a cloud environment spread across multiple servers.
 ![Screenshot 2022-11-24 201037](https://user-images.githubusercontent.com/67701001/203846052-e4780e4b-bc3e-4935-a5a1-02ee6106fa2a.png)
 
+# Core Internet Technologies:
+
+## Internet Protocols:
+Data sent across the internet can not be accomplished without IP addresses. IP addresses can be seen as a physical address for each device.
+There are two types of protocols, IPv4 and IPv6.
+
+In IPv4 an IP address contains 4 octets separated by dots: ```192.0.2.235```
+
+In IPv6 it is made up of 8 groups of hexadecimal digits separated by a colon: ```4257:0a00:1567:0200:ff00:0042:8329```
+
+When you send data across a network you send the data in intervals called **IP Packets**.
+These packets contain headers and payload.
