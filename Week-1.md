@@ -51,3 +51,32 @@ In IPv6 it is made up of 8 groups of hexadecimal digits separated by a colon: ``
 
 When you send data across a network you send the data in intervals called **IP Packets**.
 These packets contain headers and payload.
+
+## HTTP:
+HTTP is an operation protocol. It is communication protocol used whenever you browse the web. It is used to transfer HTML, CSS and JavaScript documents across the internet. It is a request-response based protocol. Your browser makes a request to a server and in turn the server responds back to you.
+![Screenshot 2022-11-24 203556](https://user-images.githubusercontent.com/67701001/203848753-82900fab-4b3b-42b8-af69-52b5978b73eb.png)
+
+HTTP requests are made up of:
+ - Method
+ - Path
+ - Version
+ - Headers
+
+Most common HTTP requests are:
+ - GET
+ - POST 
+ - PUT 
+ - DELETE
+
+![Screenshot 2022-11-24 203759](https://user-images.githubusercontent.com/67701001/203848974-9b4d6250-88dc-4026-86d7-eb47653a79c5.png)
+
+There are 5 groups of status codes, they are grouped by the first number of the code: 
+ - Informational: 100 - 199
+ - Successful: 200 - 299
+ - Redirection: 300 - 399
+ - Client Error: 400 - 499
+ - Server Error: 500 - 599
+
+
+
+
