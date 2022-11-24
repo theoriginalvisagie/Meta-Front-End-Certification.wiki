@@ -63,10 +63,12 @@ HTTP requests are made up of:
  - Headers
 
 Most common HTTP requests are:
- - GET
- - POST 
- - PUT 
- - DELETE
+| HTTP Method | Description |
+| ----------- | ----------- |
+| GET | The client requests a resource on the web server. |
+| POST | The client submits data to a resource on the web server. |
+| PUT | The client replaces a resource on the web server. |
+| DELETE | The client deletes a resource on the web server. |
 
 ![Screenshot 2022-11-24 203759](https://user-images.githubusercontent.com/67701001/203848974-9b4d6250-88dc-4026-86d7-eb47653a79c5.png)
 
@@ -76,6 +78,8 @@ There are 5 groups of status codes, they are grouped by the first number of the 
  - Redirection: 300 - 399
  - Client Error: 400 - 499
  - Server Error: 500 - 599
+
+HTTPS is the secure version of HTTP. It uses encryption to communicate to and from the server and browser. Before the content is sent it gets encrypted. 
 
 
 
