@@ -163,10 +163,11 @@ You will notice that the images are huge when you load your page again and we ca
         </head>
         <body>
             <h1>Our Menu:</h1>
-            <img src="falafel.png" alt="" srcset="" width='250px' height='150px'><h2>Falafel</h2>
+            <h2>Falafel</h2>
+            <img src="falafel.png" alt="" srcset="" width='250px' height='150px'>
             <p>Chickpea, Herbs and Spices.</p>
             <h2>Pasta Salad</h2>
-            <img src="pasta_salad.jpg" alt="" srcset="" width='250px' height='150px'><h2>Falafel</h2>
+            <img src="pasta_salad.jpg" alt="" srcset="" width='250px' height='150px'>
             <p>Lettuce, Vegetables and Mozzarella.</p>
 
             <a href="location.html">Our Location</a>
