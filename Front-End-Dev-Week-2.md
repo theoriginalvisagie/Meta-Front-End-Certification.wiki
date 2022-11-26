@@ -104,7 +104,7 @@ The text withing the _href_ part is your path to the next file and the _Our Loca
 
 Save the file and run it in your browser.
 
-**index.html:**
+**index.html**
 ```html
 <!DOCTYPE html>
     <html>
@@ -123,7 +123,7 @@ Save the file and run it in your browser.
 </html>
 ```
 
-**location.html:***
+**location.html**
 ```
 <!DOCTYPE html>
     <html lang="en">
@@ -136,3 +136,44 @@ Save the file and run it in your browser.
         </body>
     </html>
 ```
+
+## Adding Images:
+
+Images add more life to your pages. Images do not get inserted in the HTML file, but rather they get linked to it in the same way as an _anchor_ tag.
+
+Add two images to your project folder and then we are going to link them using the _img_ tag. We use the image tag as follows:
+```html
+  <img src="falafel.png" alt="falafel picture"><h2>Falafel</h2>
+```
+
+The _src_ specifies the path to your image, and the _alt_ is a description of the image. We add a description just incase our browser can't load the image, this way the user can still see what the image is supposed to be about.
+
+You will notice that the images are huge when you load your page again and we can resize them by adding a _width_ and a _height_ attribute to the _img_ tag:
+
+```html
+<img src="falafel.png" alt="falafel picture" width='250px' height='150px'><h2>Falafel</h2>
+```
+
+**index.html**
+```html
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>Little Lemon</title>
+        </head>
+        <body>
+            <h1>Our Menu:</h1>
+            <img src="falafel.png" alt="" srcset="" width='250px' height='150px'><h2>Falafel</h2>
+            <p>Chickpea, Herbs and Spices.</p>
+            <h2>Pasta Salad</h2>
+            <img src="pasta_salad.jpg" alt="" srcset="" width='250px' height='150px'><h2>Falafel</h2>
+            <p>Lettuce, Vegetables and Mozzarella.</p>
+
+            <a href="location.html">Our Location</a>
+        </body>
+</html>
+```
+
+**Web Page:**
+
+![Screenshot 2022-11-26 153451](https://user-images.githubusercontent.com/67701001/204091533-bd39d4e7-4366-4a90-8759-fe6aa23290a6.png)
