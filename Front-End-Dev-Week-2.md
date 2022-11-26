@@ -75,5 +75,31 @@ Save your file and open it up in your browser and it should look like this:
 
 ![Screenshot 2022-11-26 145225](https://user-images.githubusercontent.com/67701001/204090591-95f6f0cc-3390-46d8-9522-c4e183d211f7.png)
 
+To read up more about HTML tags you can head over to the [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) documentation.
 
+## Linking Documents:
 
+To link HTML files, we use an anchor tag, ```<a></a>```.
+
+As per the previous section, create a new file called ```location.html``` and add your boiler code with a heading and a paragraph tag.
+```html
+<!DOCTYPE html>
+    <html>
+        <head>        
+            <title>Little Lemon</title>
+        </head>
+        <body>
+            <h1>Our Location:</h1>
+            <p>123 Home Road, Main District, Capital City.</p>
+        </body>
+    </html>
+```
+
+After you have done this navigate back to ```index.html``` and add the following anchor tag below your last paragraph.
+```html
+<a href="location.html">Our Location</a>
+```
+
+The text withing the _href_ part is your path to the next file and the _Our Location_ text is the text you want to display to the user for them to click on.
+
+Save the file and run it in your browser.
