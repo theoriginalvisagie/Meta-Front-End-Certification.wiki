@@ -28,3 +28,52 @@ The HTML specification(rules/structure) is maintained by the _World Wide Web Con
 
 ## HTML Documents:
 
+One does not need to host HTML files on server to view them. You can simply save them on your machine and open them with your browser to view them.
+
+To start creating an HTML page. Open up your IDE, in this case we are using Visual Studio Code. Create a new file called ```index.html```.
+
+![Screenshot 2022-11-26 150343](https://user-images.githubusercontent.com/67701001/204090353-2fe003bf-5f39-4483-8fb8-dd446b0f8390.png)
+
+Before we start building our page, we need a bit of code that we call Boiler Plate Code:
+```html
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title></title>
+        </head>
+        <body>
+           
+        </body>
+</html>
+```
+
+The _DOCTYPE_ tell the browser that this is a HTML page. 
+Between your opening and closing ```<html></html>``` is where you content is going to live.
+
+You will see there is a pear of ```<head>``` tags. Within these tags is where you define your website's title, ```<title>My First Web Page</title>``` and any relevant style sheets and JavaScript files.
+
+Between the opening and closing ```<body>``` tags is where your content is going to live.
+
+We will add a Heading with two subheadings and a paragraph underneath each heading. The full code will look like as follows:
+```html
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>Little Lemon</title>
+        </head>
+        <body>
+            <h1>Our Menu:</h1>
+            <h2>Falafel</h2>
+            <p>Chickpea, Herbs and Spices.</p>
+            <h2>Pasta Salad</h2>
+            <p>Lettuce, Vegetables and Mozzarella.</p>
+        </body>
+</html>
+```
+
+Save your file and open it up in your browser and it should look like this:
+
+![Screenshot 2022-11-26 145225](https://user-images.githubusercontent.com/67701001/204090591-95f6f0cc-3390-46d8-9522-c4e183d211f7.png)
+
+
+
