@@ -103,3 +103,36 @@ After you have done this navigate back to ```index.html``` and add the following
 The text withing the _href_ part is your path to the next file and the _Our Location_ text is the text you want to display to the user for them to click on.
 
 Save the file and run it in your browser.
+
+**index.html:**
+```html
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>Little Lemon</title>
+        </head>
+        <body>
+            <h1>Our Menu:</h1>
+            <h2>Falafel</h2>
+            <p>Chickpea, Herbs and Spices.</p>
+            <h2>Pasta Salad</h2>
+            <p>Lettuce, Vegetables and Mozzarella.</p>
+
+            <a href="location.html">Our Location</a>
+        </body>
+</html>
+```
+
+**location.html:***
+```
+<!DOCTYPE html>
+    <html lang="en">
+        <head>        
+            <title>Little Lemon</title>
+        </head>
+        <body>
+            <h1>Our Location:</h1>
+            <p>123 Home Road, Main District, Capital City.</p>
+        </body>
+    </html>
+```
