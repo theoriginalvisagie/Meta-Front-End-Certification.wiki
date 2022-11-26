@@ -177,4 +177,4 @@ You will notice that the images are huge when you load your page again and we ca
 
 **Web Page:**
 
-![Screenshot 2022-11-26 153451](https://user-images.githubusercontent.com/67701001/204091533-bd39d4e7-4366-4a90-8759-fe6aa23290a6.png)
+![Screenshot 2022-11-26 153715](https://user-images.githubusercontent.com/67701001/204091675-f7fe0c79-bb4f-4f2e-ab14-cb60bab2eed4.png)
