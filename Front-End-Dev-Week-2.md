@@ -178,3 +178,91 @@ You will notice that the images are huge when you load your page again and we ca
 **Web Page:**
 
 ![Screenshot 2022-11-26 153715](https://user-images.githubusercontent.com/67701001/204091675-f7fe0c79-bb4f-4f2e-ab14-cb60bab2eed4.png)
+
+## HTML Tables:
+
+Table are a convenient way to organize data. We create table in the following way:
+
+We start by add the _table_ opening and closing tags:
+```html
+<table>
+</table>
+```
+
+In between these tags we add our row tags, **please note** for every row you want in your table, you need to add an opening and closing _tr_ tag:
+```html
+<table>
+  <tr>
+  </tr>
+  <tr>
+  </tr>
+  <tr>
+  </tr>
+</table>
+```
+
+Above we are adding three rows, now we need to add the data for each row. In the first row we are going to use _heading_ tags ```<th></th>``` to add our headings and then in the next two rows we are going to use _data_ tags ```<td></td>``` to display our data:
+```html
+<table>
+  <tr>
+    <th>Heading 1:</th>
+    <th>Heading 2:</th>
+  </tr> 
+  <tr>
+    <td>Data Row 1 A</td>
+    <td>Data Row 1 B</td>
+  </tr>
+  <tr>
+    <td>Data Row 2 A</td>
+    <td>Data Row 2 b</td>
+  </tr>
+</table>
+```
+
+Add a table to your ```idex.html``` page and give it a heading of price and dish.
+
+**index.html**
+```html
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>Little Lemon</title>
+        </head>
+        <body>
+            <h1>Our Menu:</h1>
+            <h2>Falafel</h2>
+            <img src="falafel.png" alt="" srcset="" width='250px' height='150px'>
+            <p>Chickpea, Herbs and Spices.</p>
+            <h2>Pasta Salad</h2>
+            <img src="pasta_salad.jpg" alt="" srcset="" width='250px' height='150px'>
+            <p>Lettuce, Vegetables and Mozzarella.</p>
+
+            <a href="location.html">Our Location</a>
+
+            <style>
+                table,th,td{
+                    border: 1px solid black;
+                }
+            </style>
+
+            <table>
+                <tr>
+                    <th>Dish</th>
+                    <th>Price</th>
+                </tr>
+                <tr>
+                    <td>Falafel</td>
+                    <td>$10.00</td>
+                </tr>
+                <tr>
+                    <td>Pasta Salad</td>
+                    <td>$12.00</td>
+                </tr>
+            </table>
+        </body>
+</html>
+```
+
+Save the file and run it in your browser:
+
+![Screenshot 2022-11-26 155150](https://user-images.githubusercontent.com/67701001/204092244-49cdd04c-b9be-4b3b-a911-3c050be78590.png)
