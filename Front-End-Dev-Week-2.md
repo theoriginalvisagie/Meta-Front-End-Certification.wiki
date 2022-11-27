@@ -300,4 +300,33 @@ A simple Log in form will be built as such:
 
 HTML has a dedicated password type field that will hide the characters typed.
 
-To read more about forms and input types, you can go (here)[https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form].
+To read more about forms and input types, you can go [here](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form).
+
+## The DOM:
+
+Users need to be able to interact with the elements on the page. An HTML document must be presented in a certain way so that JavaScript code can update it. We use the Document Object Model(DOM).
+
+![DOM](https://user-images.githubusercontent.com/67701001/204131180-2dc14ab1-3799-4c8e-a5e2-0d43eef03ebf.png)
+
+The DOM is simply a tree structure of the objects on your page.
+
+The DOM has a series of objects, each representing a single HTML element.
+
+![Objexts](https://user-images.githubusercontent.com/67701001/204131240-2839cc58-07ea-471c-a5c6-0a30d9f72ac7.png)
+
+![Tree](https://user-images.githubusercontent.com/67701001/204131273-8e30be46-5429-4047-8a31-2282e910b2ed.png)
+
+The above is just an example if a simple web page. We as developers can use and access the DOM to make our websites dynamic. 
+
+To read more about the DOM, go [here](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction).
+
+## Web Accessibility.
+
+We need to be able to build websites in such a way that everyone can access and use them. 
+
+Web Accessibility is to allow people with disabilities to understand, navigate and interact with websites. It includes all disability such as:
+ - Audio & Visual
+ - Cognitive & Neurological
+ - Physical and Speech
+
+Click [here](https://developer.mozilla.org/en-US/docs/Learn/Accessibility/HTML) to read more about WA.
