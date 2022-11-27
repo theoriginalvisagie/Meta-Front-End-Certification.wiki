@@ -364,4 +364,23 @@ You will create a ```link``` tag in the ```<head>``` part of your HTML file and 
 
 To read more about CSS go [here](https://developer.mozilla.org/en-US/docs/Web/CSS).
 
-CSS has specificity, which is an important part of working with it. To read more clicl=k [here](https://www.w3schools.com/css/css_specificity.asp).
+CSS has specificity, which is an important part of working with it. To read more click [here](https://www.w3schools.com/css/css_specificity.asp).
+
+## Box Model:
+
+The box model helps us to create a structured layout on our websites to allow users eyes to easily flow through the content.
+
+The web browser need to know how to display the HTML elements on the screen. To this, it allocates a rectangle box to each element. 
+
+![Box Model](https://user-images.githubusercontent.com/67701001/204135040-116bcd4d-8016-4a75-820f-580bd0600e7d.png)
+
+CSS rules are applied to the boxes.
+
+Every Box consists of Four Parts:
+ - Content: Actual content of the element.
+ - Border: Different types of border styles and width.
+ - Padding: Extends the content width.
+ - Margin: Extends on the padding and border.
+
+Click [here](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Box_Model/Introduction_to_the_CSS_box_model) to read more.
+
