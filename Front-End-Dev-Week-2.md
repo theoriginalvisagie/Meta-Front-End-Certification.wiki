@@ -266,3 +266,38 @@ Add a table to your ```idex.html``` page and give it a heading of price and dish
 Save the file and run it in your browser:
 
 ![Screenshot 2022-11-26 155150](https://user-images.githubusercontent.com/67701001/204092244-49cdd04c-b9be-4b3b-a911-3c050be78590.png)
+
+## HTML Forms:
+
+HTML forms are a useful way to get information for the user. When you enter data into a form the form submits a request to the server, where the data will be processed.
+
+![HTTP Request froms](https://user-images.githubusercontent.com/67701001/204130880-99d08a7f-66a1-440f-a7f6-1bc5c5460bb0.png)
+
+
+We define forms by using the ```<form>``` tags:
+```html
+<form action='submit.php' method='post'>
+</form>
+```
+
+A from has a action and a method attribute:
+| Attribute | Usage |
+| --------- | ----- |
+| action | The page where the form needs to be submitted to. |
+| method | The method needed for the submission, _GET_ or _POST_ |
+
+All the elements that you need you define inbetween the ```<form>``` tags.
+
+A simple Log in form will be built as such:
+```html
+<form action='login.php' method='post'>
+  <label for='username'>Username:</label>
+  <input type='text' name='username' />
+  <label for='password'>Password:</label>
+  <input type='password' name='password' />
+</form>
+```
+
+HTML has a dedicated password type field that will hide the characters typed.
+
+To read more about forms and input types, you can go (here)[https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form].
