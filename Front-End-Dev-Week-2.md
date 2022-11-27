@@ -320,7 +320,7 @@ The above is just an example if a simple web page. We as developers can use and 
 
 To read more about the DOM, go [here](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction).
 
-## Web Accessibility.
+## Web Accessibility:
 
 We need to be able to build websites in such a way that everyone can access and use them. 
 
@@ -330,3 +330,5 @@ Web Accessibility is to allow people with disabilities to understand, navigate a
  - Physical and Speech
 
 Click [here](https://developer.mozilla.org/en-US/docs/Learn/Accessibility/HTML) to read more about WA.
+
+Web Accessibility needs to be taken into account from the start of a project, it becomes extremely difficult to rewrite code down the line to have it conform to the WAI (Web Accessibility Initiative).
