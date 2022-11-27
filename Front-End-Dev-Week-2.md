@@ -363,3 +363,5 @@ You will create a ```link``` tag in the ```<head>``` part of your HTML file and 
 ```
 
 To read more about CSS go [here](https://developer.mozilla.org/en-US/docs/Web/CSS).
+
+CSS has specificity, which is an important part of working with it. To read more clicl=k [here](https://www.w3schools.com/css/css_specificity.asp).
