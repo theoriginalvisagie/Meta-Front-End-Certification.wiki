@@ -332,3 +332,34 @@ Web Accessibility is to allow people with disabilities to understand, navigate a
 Click [here](https://developer.mozilla.org/en-US/docs/Learn/Accessibility/HTML) to read more about WA.
 
 Web Accessibility needs to be taken into account from the start of a project, it becomes extremely difficult to rewrite code down the line to have it conform to the WAI (Web Accessibility Initiative).
+
+# CSS Basics:
+
+CSS or Cascading Styling Sheet, is a way that we style websites. You can think of how you style a house, with art, paint, curtains etc. It brings life to your website.
+
+## Selecting and Styling:
+
+There are 5 elements in CSS we need to understand.
+
+The declaration block starts with a left curly bracket (_{_) and ends with a right curly bracket (_}_). Between these are the style declarations.
+The first element is the selector, this indicates which element(s) you wish to style. The declaration block holds information about the properties you are going to apply to the element.
+
+```css
+h1{
+  color: blue;
+  background-color: grey;
+}
+```
+
+Each declaration block has a property and value pair. In the above example the properties we are changing are the ```color``` and ```background-color``` properties, we give them values of ```blue``` and ```grey``` respectively. This tell the browser how to display our ```h1``` elements.
+
+A useful extension to have installed on Visual Studio Code is the Live Preview from Microsoft. This enables you to view changes to your web page in real time.
+
+We define CSS rules in ```.css``` files. Generally we will create a css file called ```style.css``` and then we will need to link it in our HTML file as follows:
+
+You will create a ```link``` tag in the ```<head>``` part of your HTML file and give it a _rel_ of _stylesheet_ with with an _href_ with the path to your style sheet.
+```html
+<link rel="stylesheet" href="style.css">
+```
+
+To read more about CSS go [here](https://developer.mozilla.org/en-US/docs/Web/CSS).
