@@ -44,3 +44,15 @@ A full boiler plate example will look as follows:
         </body>
     </html>
 ```
+
+What happens if we have multiple dependencies that have dependencies within themselves? Or how do we know we are using the same versions as the rest of the team.
+
+This is where we use _Package Managers_. This is a tool that automatically downloads and install dependencies/packages.
+
+![Pack Man](https://user-images.githubusercontent.com/67701001/204146361-f2010814-0314-47ca-a9db-24e9b5e417ef.png)
+
+
+Now that we have all of our packages, we need to include them in our project. This can take forever. We have what is called a Bundler. Bundlers create bundles of your packages and install and includes them for you, this gets inserted into a single file to make it easier to handle.
+
+
+![bundler](https://user-images.githubusercontent.com/67701001/204146524-a3567b5d-85ac-449a-93b8-69c6d8ce9a8c.png)
