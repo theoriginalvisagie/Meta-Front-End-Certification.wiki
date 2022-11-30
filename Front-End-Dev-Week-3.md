@@ -79,3 +79,12 @@ Some people refer to it as a "front-end" framework, and some are trying to be mo
 Simply put, Bootstrap is a library of CSS and JavaScript code that you can combine to quickly build visually appealing websites.
 
 To read more about Bootstrap go [here](https://getbootstrap.com/docs/5.2/getting-started/introduction/). 
+
+## Other CSS Frameworks/Libraries:
+As a developer, you'll use many CSS libraries and frameworks throughout your career. As you move on to different projects and as technologies advance, knowing what solutions are available is critical. 
+
+[Foundation](https://get.foundation/)
+[Pure.css](https://purecss.io/)
+[Tailwind CSS](https://tailwindcss.com/)
+[UIKit](https://getuikit.com/)
+[MVP.css](https://andybrewer.github.io/mvp/)
