@@ -124,3 +124,11 @@ Updating the DOM takes time and resources to do it. React components have a 1-to
 React uses the virtual DOM to update the browser DOM only when it needs to. It checks to see if the browser DOM matches the Virtual DOM, if nothing has changed then nothing happens, otherwise the one updates the other. This is called _reconciliation_. 
 
 React updates the virtual DOM and compares it to the previous version of the virtual DOM. If a change has occurred, only that element is updated in the browser DOM. Changes on the browser DOM cause the displayed webpage to change.
+
+The Fiber Architecture allows React to incrementally render the web page. What this means is that instead of immediately updating the browser DOM with all virtual DOM changes, React can spread the update over time. But what does "over time" mean?
+
+Imagine a really long web page in the web browser. If the user scrolls to the bottom, the top of the web page is no longer visible. The user then clicks a button on the bottom of the web page that updates some text on the top of the web page.
+
+But the top of the page isn’t visible. Therefore, why update it immediately?
+
+Perhaps there is text currently displayed on the bottom of the page that also updates when the button is clicked. Wouldn’t that be a higher priority to update than the non-visible text?
