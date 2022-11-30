@@ -114,3 +114,13 @@ Lazy Loading: The server only returns the minimum HTML, JS and CSS.
 React is a component based library. React is used to develop SPA's and mobile apps with React Native. Its usefulness comes in by allowing us as developers to write less code and maintain functionality. This helps with maintainability and testing.
 
 The key concepts is its components. A component is a small piece of code such as a music player or a gallery. The beauty of this is, we can reuse the components throughout our project.
+
+## How Does React Work:
+
+Updating the DOM takes time and resources to do it. React components have a 1-to-1 relationship with HTML elements. React has a virtual DOM. It builds this out in memory. 
+
+![Screenshot 2022-11-30 210043](https://user-images.githubusercontent.com/67701001/204885471-fb66bb53-486c-41b9-b1e9-a1e42cd55f01.png)
+
+React uses the virtual DOM to update the browser DOM only when it needs to. It checks to see if the browser DOM matches the Virtual DOM, if nothing has changed then nothing happens, otherwise the one updates the other. This is called _reconciliation_. 
+
+React updates the virtual DOM and compares it to the previous version of the virtual DOM. If a change has occurred, only that element is updated in the browser DOM. Changes on the browser DOM cause the displayed webpage to change.
