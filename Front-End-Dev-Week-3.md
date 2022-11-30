@@ -1,8 +1,8 @@
-# Intro To UI Frameworks and Libraries:
+## Intro To UI Frameworks and Libraries:
 
 Just as you can either cook a meal on your own, or by using a recipe, so can we as developers either build a website from scratch or by using frameworks and libraries.
 
-# Working With Libraries:
+## Working With Libraries:
 
 We know that we write code in our application and then in turn it communicates with API's provided by libraries and frameworks. 
 
@@ -57,7 +57,7 @@ Now that we have all of our packages, we need to include them in our project. Th
 
 ![bundler](https://user-images.githubusercontent.com/67701001/204146524-a3567b5d-85ac-449a-93b8-69c6d8ce9a8c.png)
 
-# Responsive Design:
+## Responsive Design:
 
 Responsive design is when a web page can automatically adjust to the screen size of the device it is being viewed on.
 
@@ -70,7 +70,7 @@ Responsive design is a set of 3 practices:
 
 Modern web development is all about **components**. Small pieces of reusable code that allow you to build websites quickly.
 
-# Bootstrap:
+## Bootstrap:
 
 Bootstrap is often described as a way to "build fast, responsive sites" and it is a "feature-packed, powerful, and extensible frontend toolkit". 
 
