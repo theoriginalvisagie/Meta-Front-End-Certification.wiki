@@ -2,7 +2,7 @@
 
 Just as you can either cook a meal on your own, or by using a recipe, so can we as developers either build a website from scratch or by using frameworks and libraries.
 
-## Working With Libraries:
+# Working With Libraries:
 
 We know that we write code in our application and then in turn it communicates with API's provided by libraries and frameworks. 
 
@@ -56,3 +56,5 @@ Now that we have all of our packages, we need to include them in our project. Th
 
 
 ![bundler](https://user-images.githubusercontent.com/67701001/204146524-a3567b5d-85ac-449a-93b8-69c6d8ce9a8c.png)
+
+# Responsive Design:
