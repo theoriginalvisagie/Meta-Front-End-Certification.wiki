@@ -58,3 +58,24 @@ Now that we have all of our packages, we need to include them in our project. Th
 ![bundler](https://user-images.githubusercontent.com/67701001/204146524-a3567b5d-85ac-449a-93b8-69c6d8ce9a8c.png)
 
 # Responsive Design:
+
+Responsive design is when a web page can automatically adjust to the screen size of the device it is being viewed on.
+
+![Screenshot 2022-11-30 190231](https://user-images.githubusercontent.com/67701001/204861321-8ba35346-812c-44e6-8b1f-5fbd83ea1bd4.png)
+
+Responsive design is a set of 3 practices:
+ - Flexible Grids: Defined in percentages.
+ - Fluid Images: Setting the max sizes of an image.
+ - Media Queries: CSS queries.
+
+Modern web development is all about **components**. Small pieces of reusable code that allow you to build websites quickly.
+
+# Bootstrap:
+
+Bootstrap is often described as a way to "build fast, responsive sites" and it is a "feature-packed, powerful, and extensible frontend toolkit". 
+
+Some people refer to it as a "front-end" framework, and some are trying to be more specific by referring to it as a "CSS framework" or a “CSS library”.
+
+Simply put, Bootstrap is a library of CSS and JavaScript code that you can combine to quickly build visually appealing websites.
+
+To read more about Bootstrap go [here](https://getbootstrap.com/docs/5.2/getting-started/introduction/). 
