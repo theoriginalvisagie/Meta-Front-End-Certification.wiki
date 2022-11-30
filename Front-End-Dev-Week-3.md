@@ -88,3 +88,29 @@ As a developer, you'll use many CSS libraries and frameworks throughout your car
  - [Tailwind CSS](https://tailwindcss.com/)
  - [UIKit](https://getuikit.com/)
  - [MVP.css](https://andybrewer.github.io/mvp/)
+
+# Introduction To React:
+
+Static content are files that the server transfers just as they are stored. Dynamic content is generated as the _http_ request is made. The webserver communicates with an application server.
+
+## Static Content:
+When you want to watch a video, you click on the play button and a request is sent to the server. The server responds by sending back the video and playing it.
+
+## Dynamic Content:
+Dynamic content is generated as you use the website. When you login to a website, the server checks that you have an account. After the server responds it sends back the content related to your profile. In general a dynamic website is slower than a static website. To get past this the site uses Caching.
+
+## Single Page Applications:
+
+SPA's have one HTML page that get's sent from the server to the browser. This page's content gets update as the users interact. It allows the user to interact with the site without having to download entire files.
+
+SPA's have two methods of serving content, bundling and lazy loading.
+
+Bundling: The server returns all needed HTML, JS and CSS files immediately.
+
+Lazy Loading: The server only returns the minimum HTML, JS and CSS. 
+
+## What is React:
+
+React is a component based library. React is used to develop SPA's and mobile apps with React Native. Its usefulness comes in by allowing us as developers to write less code and maintain functionality. This helps with maintainability and testing.
+
+The key concepts is its components. A component is a small piece of code such as a music player or a gallery. The beauty of this is, we can reuse the components throughout our project.
