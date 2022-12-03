@@ -19,3 +19,38 @@ Languages like JavaScript is a high level language, meaning it needs to be inter
 ## JavaScript:
 
 JavaScript or JS is a language that builds interactivity into web pages. It is the language of the web. JS has been the main way to interact with the internet on the client side. By using JS we can build interactive web apps for our users to interact with, such as video players, maps etc. 
+
+On the a server JS can be used to power up websites and connect with databases. We can also use JS to build mobile apps.
+
+## Writing Your First Code:
+
+There are two varieties of comments in JavaScript, single-line comments & multi-line comments:
+```js
+// this is a comment!
+
+/*
+this
+is
+a
+multi-line
+comment
+*/
+```
+
+Comments are empowering because they facilitate communication with your future self or with your team members, allowing you to ask questions about the code, mark the code as "to do", or as "to improve", or just simply explain what a given piece of code does.
+
+In Chrome, with the Developer Tools open, click into the empty space in the console tab, just to the right of the blue > character. You should see a blinking vertical line (also referred to as "the cursor"). The cursor indicates that you can type into the console.
+
+If you type valid JavaScript code, it will be executed, meaning: it will be processed and it might result in some kind of output.
+
+You'll now use the ```console.log``` function to output the words "Hello, World".
+
+To do so, type the following command into the console: 
+```js
+console.log("Hello, World");
+```
+
+You can style the output in the console as well:
+```js
+console.log("%cHello, World", "color: blue; font-size: 40px");
+```
