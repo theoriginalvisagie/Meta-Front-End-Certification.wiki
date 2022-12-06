@@ -102,6 +102,7 @@ Operators are used to perform operations on variables and data.
 | - | Subtraction | 3 - 2 |
 | / | Division | 35/5 |
 | * | Multiplication | 7*4 |
+| % | Left over | 11 % 5 |
 
 ### Comparison Operators:
 | Operator | Meaning | Example |
