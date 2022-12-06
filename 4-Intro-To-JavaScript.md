@@ -122,3 +122,22 @@ Operators are used to perform operations on variables and data.
 | ```&&``` | Checks both conditions to be true | ```a > 5 && a < 10``` |
 | ``` \|\| ``` | Checks at least on condition to be true | ```a > 5 \|\| a < 10``` |
 | ```!``` | Returns false if result is true | ```!(a > 5)``` |
+
+# Conditionals and Loops:
+
+Every day we make discissions. If it rains we take an umbrella, if it doesn't rain then we don't take an umbrella.
+
+## If Statments:
+Within an _IF_ statement, the code within the block will only be executed if the condition is met. i.e.
+
+```js
+let myNum = 5;
+
+if(muNum > 5){
+  conosle.log("The number is greater than five.");
+}else{
+  conosle.log("The number is not greater than five.");
+}
+```
+
+We can use the conditional operators in the previous heading to check if statements.
