@@ -79,3 +79,41 @@ let greeting = "Hello";
 
 console.log(greeting + " " + myName);
 ```
+
+## Data Types:
+There are 7 primitive data types in JavaScript:
+| Data Type | Use | Example | 
+|-----------|-----|---------|
+| String | text based data| "John" |
+| Number | numerical base data| 40 |
+| Boolean | Making Decisions | ```true``` or ```false``` |
+| Null | Absence of a value||
+| Undefined | Undefined value||
+| BigInt | More numbers than ```number```||
+| Symbol | Unique Identifier | #3745 |
+
+## Operators:
+
+Operators are used to perform operations on variables and data.
+### Arithmetic Operators:
+| Operator | Meaning | Example |
+|----------|---------|---------|
+| + | Addition | 2 + 3 |
+| - | Subtraction | 3 - 2 |
+| / | Division | 35/5 |
+| * | Multiplication | 7*4 |
+
+### Comparison Operators:
+| Operator | Meaning | Example |
+|----------|---------|---------|
+| < | Greater Than | 3 > 2 |
+| > | Less Than | 2 < 3 |
+| == | Equal To | 5 == 5 |
+| != | Not Equal To | 5 != 6 |
+
+### Logical Operators:
+| Operator | Meaning | Example |
+|----------|---------|---------|
+| ```&&``` | Checks both conditions to be true | ```a > 5 && a < 10``` |
+| ``` \|\| ``` | Checks at least on condition to be true | ```a > 5 \|\| a < 10``` |
+| ```!``` | Returns false if result is true | ```!(a > 5)``` |
