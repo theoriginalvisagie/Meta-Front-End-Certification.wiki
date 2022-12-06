@@ -103,6 +103,8 @@ Operators are used to perform operations on variables and data.
 | / | Division | 35/5 |
 | * | Multiplication | 7*4 |
 | % | Left over | 11 % 5 |
+| += | Addition Assignment | 5 += 2 |
+| -= | Subtraction Assignment | 5 -= 2 |
 
 ### Comparison Operators:
 | Operator | Meaning | Example |
@@ -111,6 +113,8 @@ Operators are used to perform operations on variables and data.
 | > | Less Than | 2 < 3 |
 | == | Equal To | 5 == 5 |
 | != | Not Equal To | 5 != 6 |
+| === | Strict Equality | 5 === "5" |
+| !== | Strict Inequality | 5 !== "5" |
 
 ### Logical Operators:
 | Operator | Meaning | Example |
