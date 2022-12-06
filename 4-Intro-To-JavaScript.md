@@ -54,3 +54,28 @@ You can style the output in the console as well:
 ```js
 console.log("%cHello, World", "color: blue; font-size: 40px");
 ```
+
+## Variables:
+Variables are types of data structures we use to store data in. We declare and initialize a variable once and we can reuse it wherever we need.
+
+We can declare variables in two ways:
+```js
+//Option 1:
+var myName = "John";
+
+//Option 2:
+let myName = "John";
+```
+
+We can access these variables and print the to screen as follows:
+```js
+console.log("Hello " + myName);
+```
+
+We can take it a step further and assign "Hello" to a variable as well:
+```js
+let myName = "John";
+let greeting = "Hello";
+
+console.log(greeting + " " + myName);
+```
