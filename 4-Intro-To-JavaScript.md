@@ -141,3 +141,46 @@ if(muNum > 5){
 ```
 
 We can use the conditional operators in the previous heading to check if statements.
+
+## Switch Statements:
+If there are a lot of possible outcomes, it is best practice to use a switch statement because it is easier less verbose. Being easier to read, it is easier to follow the logic, and thus reduce cognitive load of reading multiple conditions.
+
+```js
+switch(light) {
+   case 'green':
+       console.log("Drive");
+       break;
+   case 'orange':
+       console.log("Get ready");
+       break;
+   case 'red':
+       console.log("Don't drive");
+       break;
+   default:
+       console.log('The light is not green, orange, or red');
+       break;
+}
+```
+
+## Loops:
+
+We use loops to minimize code that we find we are repeating.
+```js
+let counter = 10;
+
+while(counter > 0){
+  console.log(counter);
+  counter--;
+}
+
+if(counter == 0){
+  console.log("Happy New Year");
+}
+
+for(let i = 10; i >= 0; i--){
+    console.log(i);
+    if(i == 0){
+        console.log("Happy New Year");
+    }
+}
+```
