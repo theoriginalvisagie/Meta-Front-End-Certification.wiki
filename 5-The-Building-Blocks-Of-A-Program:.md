@@ -39,3 +39,16 @@ for(let i = 0; i <= train1.length; i++){
 }
 
 ```
+
+## Arrays and Functions:
+Here is an example of how we would use an array and a function together.
+```js
+function listArrayItems(arr) {
+    for (var i = 0; i < arr.length; i++) {
+        console.log(i, arr[i])
+    }
+}
+var colors = ['red', 'orange', 'yellow', 'green', 'blue', 'purple', 'pink'];
+listArrayItems(colors);
+```
+ 
