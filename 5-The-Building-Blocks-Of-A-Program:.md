@@ -79,4 +79,44 @@ var storeManager = {
 
 // Adding properties to the object:
 storeManager.nextAchievement = "Open a new store";
+
+// Access Object Properties
+console.log(storeManager.health);
+```
+
+There is an alternative syntax to the dot notation we used up until this point.
+
+This alternative syntax is known as the brackets notation.
+
+To understand how it works, it's best to use an example, so we'll go through the process of coding the house2 object again, in the same way that we did with the dot notation, only this time, we'll use the brackets notation.
+```js
+var house2 = {};
+
+house2["rooms"] = 4;
+house2['color']= "pink";
+house2["priceUSD"] = 12345;
+
+console.log(house2); 
+// Output: {rooms: 4, color: 'pink', priceUSD: 12345}
+```
+
+There's one really useful thing that bracket notation has but is not available in the dot notation: It can evaluate expressions.
+To understand what that means, consider the following example:
+```js
+var arrOfKeys = ['speed', 'altitude', 'color'];
+var drone = {
+    speed: 100,
+    altitude: 200,
+    color: "red"
+}
+
+for (var i = 0; i < arrOfKeys.length; i++) {
+    console.log(drone[arrOfKeys[i]])
+}
+
+/* Output
+* 100
+* 200
+* red
+*/
 ```
