@@ -54,4 +54,29 @@ listArrayItems(colors);
 
 ## Objects:
 
- 
+Objects are a way we can have a lot of data that is related in one place, "Object". For instance if you are building a game and one of the characters is a store manger, rather than declaring variables for every single trait the character might have we can declare an object that has everything stored inside of it.
+
+Sometimes, an entire object can be immediately built, using the object literal syntax, by specifying the object's properties, delimited as key-value pairs.
+```js
+var storeManager = {}
+
+storeManager.socialSkills = 50;
+storeManager.streetSmarts = 50;
+storeManager.health = 30;
+storeManager.greaating = "Let's make some money!";
+```
+
+Objects can be described as collections of related properties. 
+
+We can build objects in the following was as well.
+```js
+var storeManager = {
+  socialSkills: 50,
+  streetSmarts: 50,
+  health: 30,
+  greaating: "Let's make some money!"
+}
+
+// Adding properties to the object:
+storeManager.nextAchievement = "Open a new store";
+```
