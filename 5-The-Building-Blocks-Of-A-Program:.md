@@ -153,3 +153,71 @@ The out put of the code block above will be as follows:
 The engine is running
 The lights are on.
 ```
+
+# Error Handling:
+
+Debugging an application can be a pain stacking task. In JavaScript we get a bunch of different error types. Let's look at the following.
+
+## Syntax and Type Errors:
+Syntax Errors are a piece of code that JavaScript cannot read. ex:
+```js
+var word = "hello;
+```
+
+if we are trying to run an array method on a number, JS will throw a Type error, because it cannot read that line of code.
+```js
+(5).pop();
+```
+
+## Try Catch Blocks:
+
+We can use Try Catch block to catch an error and output it to the console or do something with it.
+```js
+try{
+  throw new Error();
+}catch(err){
+  console.log(err);
+}
+```
+
+## Defensive programming:
+
+Defensive programming is all about assuming that all the arguments a function will receive are of the wrong type,  the wrong value or both.
+
+In other words, you are assuming that things will go wrong and you are proactive in thinking about such scenarios before they happen, so as to make your function less likely to cause errors because of faulty inputs.
+
+We can imporve on the following code:
+```js
+function letterFinder(word, match) {
+    for(i = 0; i < word.length; i++) {
+        if(word[i] == match) {
+            console.log('Found the', match, 'at', i)
+        } else {
+            console.log('---No match found at', i)
+        }
+    }
+}
+```
+
+```js
+function letterFinder(word, match) {
+    let condition1 = typeof(word) == 'string' && word.length >= 2;
+    let condition2 = typeof(match) == 'string' && match.length == 1;
+
+    if(condition1 && condition2){
+        for(let i = 0; i < word.length; i++) {
+            if(word[i] == match) {
+                console.log('Found the', match, 'at', i)
+            } else {
+                console.log('---No match found at', i)
+            }
+        }
+    }else{
+        console.log("Please pass correct arguments to the function.");
+    }
+    
+}
+
+letterFinder("cat","c");
+
+```
