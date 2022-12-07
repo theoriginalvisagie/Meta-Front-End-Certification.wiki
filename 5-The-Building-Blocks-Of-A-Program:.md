@@ -120,3 +120,36 @@ for (var i = 0; i < arrOfKeys.length; i++) {
 * red
 */
 ```
+
+We can add new key-value pairs to existing objects using the dot notation and the assignment operator. ​These are known as properties, and can take many data types, including functions.
+```js
+var car = {};​
+
+car.color = "red";​
+
+car.turnKey = function() { ​
+  console.log('engine running'); ​
+}
+
+car.lightsOn = function() {
+    console.log("The lights are on.")
+}
+
+console.log(car);
+car.turnTheKey();
+car.lightsOn()
+```
+Remember that all the key-value pairs in an object are referred to simply as properties. However, if I want to differentiate between the properties that can be executed, then I refer to such properties as methods.
+
+The out put of the code block above will be as follows:
+```
+{ mileage: 98765, color: 'red' }
+{
+  mileage: 98765,
+  color: 'red',
+  turnTheKey: [Function (anonymous)],
+  lightsOn: [Function (anonymous)]
+}
+The engine is running
+The lights are on.
+```
