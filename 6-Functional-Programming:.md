@@ -55,3 +55,18 @@ We can think of scope as a two way mirror. Only one side is transparent. The cod
 
 ![scope](https://user-images.githubusercontent.com/67701001/206415933-857137f1-c73c-4fb8-98e1-acc844ced65d.jpg)
 
+ES6 introduced **Block** Scope to JavaScript. **Block** scope states that a variable declare within a block of code the variable is only accessible within that block of code.
+
+Block Scope is built when you declare variables with ```let``` or ```const```. You can declare tow variables with the same name using ```let```, but they will only be accusable within their scope.
+
+```js
+let color = "red";
+
+if(color == "red"){
+  let color = "blue";
+}
+
+console.log(color);// Output of "red".
+```
+
+```let``` and ```const``` are more strict than ```var```. You can't use the variable before it is declared, you can't redeclare it, it is scoped to it's block.
