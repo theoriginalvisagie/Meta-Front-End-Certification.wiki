@@ -7,3 +7,4 @@
 # Course 2: Programming With JavaScript
  - [Intro To JavaScript](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/4-Intro-To-JavaScript)
  - [The Building Blocks Of A Program](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/5-The-Building-Blocks-Of-A-Program:)
+ - [Functional Programming](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/6-Functional-Programming)
