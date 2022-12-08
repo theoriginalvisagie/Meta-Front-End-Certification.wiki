@@ -30,6 +30,8 @@ function objectMaker(val) {
 objectMaker(doubleIt(100));
 ```
 
+When writing FP code, we keep data and functionality separate and pass data into functions only when we want something computed. In functional programming, functions return new values and then use those values somewhere else in the code.
+
 ## Function Calling and Recursion:
 
 Recursion is simply a function calling itself within it. We do need to provide an exit case for the function otherwise you will end up in an infinite loop.
@@ -49,7 +51,7 @@ function example(){
 
 ## Scope:
 
-We can think of scope as a two way mirror. Only one side is transparent. The code that exists outside of a function is know as GLOBAL Scope and the code within a function is know as LOCAL scope. Code that falls within the LOCAL Scope can see all the code that falls in the GLOBAL scope, but not the other way around.
+We can think of scope as a two way mirror. Only one side is transparent. The code that exists outside of a function is know as **GLOBAL** Scope and the code within a function is know as **LOCAL** scope. Code that falls within the **LOCAL** Scope can see all the code that falls in the **GLOBAL** scope, but not the other way around.
 
 ![scope](https://user-images.githubusercontent.com/67701001/206415933-857137f1-c73c-4fb8-98e1-acc844ced65d.jpg)
 
