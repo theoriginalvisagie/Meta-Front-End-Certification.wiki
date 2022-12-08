@@ -70,3 +70,34 @@ console.log(color);// Output of "red".
 ```
 
 ```let``` and ```const``` are more strict than ```var```. You can't use the variable before it is declared, you can't redeclare it, it is scoped to it's block.
+
+# Intro To Object-Orientated Programming:
+
+OOP revolves around the idea of organizing our programs using objects to group our data and functionality. Below is an example of an object that would create to store all the data that is related to such an object.
+```js
+var purchase1 = {
+  shoes: 100,
+  stateTax: 1.2,
+  totalPrice: function(){
+    var calculation = purchase1.shoes * purchase1.stateTax;
+    console.log("Total Price: ", calculation);
+  }
+}
+
+purchase1.totalPrice();
+```
+
+To further refine the above code, we replace the _purchase1.shoes_ with _this.shoes_. The _this_ keyword simply means that it must use the current objects property.
+```js
+var purchase1 = {
+  shoes: 100,
+  stateTax: 1.2,
+  totalPrice: function(){
+    var calculation = this.shoes * this.stateTax;
+    console.log("Total Price: ", calculation);
+  }
+}
+
+purchase1.totalPrice();
+```
+
