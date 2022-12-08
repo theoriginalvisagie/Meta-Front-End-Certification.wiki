@@ -224,3 +224,22 @@ function ringTheBell(thing) {
 ringTheBell(bicycle);
 ringTheBell(door);
 ```
+
+## Inheritance:
+
+Inheritance is simply code that inherits from other code. This works with the prototype object. If we take a look at the following code.
+```js
+var bird = {
+  hasWings: true,
+  canFly: true,
+  hasFeathers: true
+}
+
+var eagle1 = new bird();
+
+// We have access to all the properties within the bird object:
+console.log("eagle1 has wings: ", eagle1.hasWings);
+console.log("eagle1 can fly: ", eagle1.canFly);
+```
+
+We can build build as many objects we want with the bird prototype.
