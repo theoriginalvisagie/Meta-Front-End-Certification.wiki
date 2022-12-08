@@ -46,3 +46,10 @@ function example(){
   example();
 }
 ```
+
+## Scope:
+
+We can think of scope as a two way mirror. Only one side is transparent. The code that exists outside of a function is know as GLOBAL Scope and the code within a function is know as LOCAL scope. Code that falls within the LOCAL Scope can see all the code that falls in the GLOBAL scope, but not the other way around.
+
+![scope](https://user-images.githubusercontent.com/67701001/206415933-857137f1-c73c-4fb8-98e1-acc844ced65d.jpg)
+
