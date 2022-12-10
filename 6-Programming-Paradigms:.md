@@ -556,7 +556,20 @@ var clothingItem = {
     season: 'autumn'
 }
 
-for( key of Object.keys(clothingItem) ) {
+for(key of Object.keys(clothingItem)){
     console.log(keys, ":", clothingItem[key])
 }
+```
+
+## Template literals:
+Template literals are an alternative way of working with strings, which was introduced in the ES6 addition to the JavaScript language. Consider the following:
+```js
+let greet = "Hello";
+let place = "World";
+
+// ES5 strings:
+console.log(greet + " " + place + "!");
+
+// ES6 strings:
+console.log(`${greet} ${place} !`)
 ```
