@@ -486,3 +486,77 @@ var cuddles = new Tiger();
 cuddles.makeSound(false); // Roar!
 cuddles.makeSound(true); // purr, Roar!
 ```
+
+# Advanced JS Features:
+
+## De-structuring:
+
+To understand what de-structuring is, imagine a folder that resembles and array/object. When we de-structure something we move an item from one array to another. The original item still exists on your original array/object.
+
+![Screenshot 2022-12-10 124851](https://user-images.githubusercontent.com/67701001/206851349-bddecf19-d4ac-4736-a7e1-d1b625b1d7ee.png)
+
+```js
+let {PI} = Math;
+```
+
+## For Loops & Objects:
+It's important to know that a for of loop cannot work on an object directly, since an object is **not iterable**. Contrary to objects, arrays are iterable. 
+```js
+const car = {
+    speed: 100,
+    color: "blue"
+}
+
+for(prop of car) {
+    console.log(prop)
+}
+// Uncaught TypeError: car is not iterable
+
+const colors = ['red','orange','yellow']
+for (var color of colors) {
+    console.log(color);
+}
+
+```
+### Object methods:
+We first need to review three built-in methods: ```Object.keys()```, ```Object.values()```, and ```Object.entries()```.
+
+```js
+// Object.keys()
+const car2 = {
+    speed: 200,
+    color: "red"
+}
+console.log(Object.keys(car2)); // ['speed','color'].
+
+// Object.values()
+const car3 = {
+    speed: 300,
+    color: "yellow"
+}
+console.log(Object.values(car3)); // [300, 'yellow']
+
+// Object.entries()
+const car4 = {
+    speed: 400,
+    color: 'magenta'
+}
+console.log(Object.entries(car4));
+// [ ['speed', 400], ['color', 'magenta'] ]
+```
+
+We now have all the ingredients that you need to loop over any object's own property keys and values.
+
+Here's a very simple example of doing just that:
+```js
+var clothingItem = {
+    price: 50,
+    color: 'beige',
+    material: 'cotton',
+    season: 'autumn'
+}
+
+for( key of Object.keys(clothingItem) ) {
+    console.log(keys, ":", clothingItem[key])
+}
+```
