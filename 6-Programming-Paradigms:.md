@@ -684,3 +684,38 @@ car1.speed = 201
 
 console.log(car1.speed, car2.speed)
 ```
+
+# JavaScript In The Browser:
+
+## Modules:
+In JS we have things called modules. Modules are stand alone code that can be re-used again and again. We can add and remove them to our program and things will still work.
+
+When genrting and HTML file, we would usually use a script tag as follows:
+```html
+<script type='text/javascript'></script>
+```
+
+How ever in ES6 we can use modules:
+```html
+<script type="module">
+        import {informalGreeting, formalGreeting} from "./greetings.js";
+        informalGreeting("Jane");
+</script>
+```
+
+The JS looks as follows:
+```js
+export const informalGreeting = (person) => {
+    console.log(`Hello ${person}`);
+}
+
+export const formalGreeting = (person) => {
+    console.log(`Good Day ${person}`);
+}
+
+const greeting = () => {
+    console.log("Howdy!");
+}
+
+export default greeting;
+```
