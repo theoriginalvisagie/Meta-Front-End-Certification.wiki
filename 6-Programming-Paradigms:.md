@@ -719,3 +719,82 @@ const greeting = () => {
 
 export default greeting;
 ```
+
+## JS DOM Manipulation:
+
+The DOM or Document Object Model, is a tree structure that maps out the HTML structure of a web app.
+
+![Screenshot 2022-12-11 124008](https://user-images.githubusercontent.com/67701001/206898956-3ff4abce-f55c-40c1-b106-f8be123351cf.png)
+
+We can make changes to the DOM in dev tools of your browser. Please note that these changes are only applicable to the local copy of the web page and when you reload the page you will get the original web page again.
+
+### Selectors:
+
+JS selectors work with the document object. This returns the object stored in the browsers memory. Below is an example of selecting a paragraph on your page.
+```js
+document.querySelector('p');
+```
+
+To select all the elements of a specific type on a web page we use the ```querySelectorAll``` method.
+```js
+document.querySelectorAll('p');
+```
+
+There are a multitude of selectores, i.e. ```getElementById```, ```getElementsByClassName``` etc.
+
+### Evet Handling:
+We use event listeners to wait for actions from the user, i.e. when a user clicks a button.
+
+```js
+const target = document.querySelector("body");
+
+function handleClick(){
+  console.log("Clicked the body");
+}
+
+target.addEventListner('click', handleClick);
+```
+
+We can add the event listener directly to an HTML element.
+```html
+<button onclick='handleClick()'>Click Me</button>
+```
+
+## JSON:
+Around 2001, Douglas Crockford came up with a data interchange format based on JavaScript objects. The name given to this format was JSON, which is JavaScript Object Notation.
+
+The two major reasons for the JSON format becoming the dominant data interchange format that it is today is two-fold:
+ - First, it's very lightweight, with syntax very similar to "a stringified JavaScript object". You'll learn more about the specifics of this later.
+ - Second, it's easier to handle in JavaScript code, since, JSON, after all, is just JavaScript.
+
+Besides being a data interchange format, JSON is also a file format. It's not uncommon to access some third-party data from a third-party website into our own code in the form of a json file.
+
+It's all about getting stringified JSON data from a server, converting ("parsing") that data into JS objects in your own code, working with the converted data in your own code, and perhaps even stringifying the result into JSON, so that this data is then ready to, for example, be sent back to a server after your code has processed it locally.
+
+Here is an example of a stringified JSON object:
+```js
+'{"color":"red", "nestedObject": { "color": "blue" } }' 
+```
+
+JSON is just an object represented as a string.
+
+Here we are going to convert a JSON object to a JS object:
+```js
+const jsonStr = '{"greeting":"Hi"}';
+JSON.parse(jsonStr);
+
+const aPlainObj = JSON.parse(jsonStr);
+
+console.log(aPlainObj.greeting);
+```
+
+Doing the revers as follows:
+```js
+const data = {
+  firstName: "John",
+  lastName: "Doe",
+  greeting: "Hi"
+};
+
+JSON.stringify(data);
+```
