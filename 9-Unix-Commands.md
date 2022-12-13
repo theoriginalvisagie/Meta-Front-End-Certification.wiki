@@ -43,6 +43,7 @@ Here are a couple of the most common commands:
 | `pwd` | shows full path of working directory |
 | `cp` | copies folders/files from one destination to another |
 | `mv` | moves folders/files from one destination to another |
+| `cat` | displays contents of selected file |
 
 ## Using Bash On Windows:
 
@@ -65,3 +66,24 @@ Once you are have typed those line press the `esc` key on your keyboard to exit 
 If you run the `ls -la` command you will see a new file appear that we just created, however it is not an executable just yet. TO change it to an executable run the following `chmod 755 testshell.sh`. Once you have run that you can rerun `ls -la` to confirm the changes have taken affect.
 
 To now run our shell file we simply type the following in our command line `./testshell.sh` and hit enter and the words "Hello World" should appear on the command line.
+
+## Redirection:
+
+With redirection you can change the standard input and output of your device.
+
+Here is an example to take input and store it in a file:
+```sh
+cat > input.txt
+```
+After you have pressed enter you can type in the text that will be saved to the file. Once done press enter and the `ctrl+d` to indicate the end of the file.
+
+To view what is in the file you can type in `cat < input.txt` and the file contents will be displayed.
+
+## Additional Resources:
+ - [Agile methodologies](https://www.planview.com/resources/guide/agile-methodologies-a-beginners-guide/)
+ - [Bash Reference Manual](https://www.gnu.org/software/bash/manual/html_node/index.html#SEC_Contents)
+ - [Bash Cheatsheet](https://devhints.io/bash)
+ - [Grep Cheatsheet](https://devhints.io/grep)
+ - [How to work with relative and absolute paths](https://www.geeksforgeeks.org/absolute-relative-pathnames-unix/)
+ - [Unix Commands Cheatsheet](https://cheatography.com/jluis/cheat-sheets/bash-and-unix-commands/)
+ - [Vim Cheatsheet](https://vim.rtorr.com/)
