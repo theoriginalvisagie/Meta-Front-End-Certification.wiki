@@ -26,6 +26,42 @@ touch exmaple.txt
 mkdir // creates a new folder
 // ex
 mkdir New Folder
-
-
 ```
+
+## Unix Commands:
+
+An important command to remember is the `man` command. This will open up a manual for the specified command that will give you instruction son how to use said command. You can use it as follows
+```sh
+man ls
+```
+
+Here are a couple of the most common commands:
+| command | use |
+|---------|-----|
+| `cd` | move between directories |
+| `ls` | show contents of working directory |
+| `pwd` | shows full path of working directory |
+| `cp` | copies folders/files from one destination to another |
+| `mv` | moves folders/files from one destination to another |
+
+## Using Bash On Windows:
+
+To use bash on windows open up your search bar and type in `bash.exe` and run it. This opens up a new bash CLI. We are going to write a simple hello world program.
+
+Once you have your bash open you can run `ls -la` to see a list of all the files in your current directory.
+
+We are going to create a new shell file by running `vim testshell.sh` this will open the vim editor and create a file called "testhshell.sh".
+
+Once in the Vim editor you can press the "i" key on your keyboard to enter the insert mode.
+
+Once in the insert mode you will insert the following:
+```sh
+#!/bin/bash
+echo "Hello World!"
+```
+
+Once you are have typed those line press the `esc` key on your keyboard to exit the insert mode and then type in `:wq!` to save the file and exit Vim.
+
+If you run the `ls -la` command you will see a new file appear that we just created, however it is not an executable just yet. TO change it to an executable run the following `chmod 755 testshell.sh`. Once you have run that you can rerun `ls -la` to confirm the changes have taken affect.
+
+To now run our shell file we simply type the following in our command line `./testshell.sh` and hit enter and the words "Hello World" should appear on the command line.
