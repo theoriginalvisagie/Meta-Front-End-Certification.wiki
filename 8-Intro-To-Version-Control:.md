@@ -32,3 +32,31 @@ Centralized Version Control Systems or CVCS contain a server and a client. The s
 
 ### Distributed Version Control Systems:
 Distributed Version Control Systems or DVCS are similar to CVCS, you still need to pull down the code to your system. The difference coms in where every user is a server and not a client. This means every time you pull code you have the entire history of the system on your machine.
+
+## VC in Software Development:
+Version Control must be complemented by other tools and procedures to ensure quality and efficiency throughout the software development process. In this lesson, we’ll explore some of the common tools and strategies developers use in conjunction with Version Control.
+
+Using Version Control without a proper **workflow** is like building a city without traffic lights; without appropriate management, everything will turn into chaos. Workflows are essential to ensure code is managed correctly and reduce mistakes from happening. Different projects will have different workflows. 
+
+**Continuous Integration**, or CI, is used to automate the integration of code changes from multiple developers into a single main stream. Using a workflow whereby small changes are merged frequently, often many times per day, will reduce the number of merge conflicts.
+
+**Continuous Delivery** is an extension of Continuous Integration. Once the changes have been merged into the main stream, a Continuous Delivery system automatically packages the application and prepares it for deployment.
+
+**Continuous Deployment** is an extension of Continuous Delivery. The goal of Continuous Deployment is to deploy and release software to customers frequently and safely. The strategy commonly involves automatically deploying to a test (also known as staging) environment first to validate the deployment package and software changes.
+
+## Development Environments:
+
+Every development team prior to releasing their new features or changes needs to verify that the code they do release is not going to cause any issues or bugs. In order to achieve this, they normally set up multiple environments for different ways to test and verify.  A common practice is for teams to have a developer environment, a UAT or QA environment, and a staging environment.
+
+### Staging:
+
+The staging environment should mimic your production environment. The reason for this is because you want to test the code in an environment that matches what you have in production. This allows teams to spot or find any potential issues prior to them getting to production. Staging environments can also be used for testing and verifying new features and allow other teams including QA or stakeholders to see and use those features as a pre-trial.
+Areas that benefit from staging environments include:
+ - New Features
+ - Testing
+ - Migrations
+ - Configuration Changes
+
+### Production:
+Production is live. It's out there for people to see and/or interact with. Any issues or problems you may have had should have been caught and fixed in the staging environment. The staging area gives the team a safety net to catch these possible issues. Any code that is deployed to production should have been tested and verified before the deployment itself. 
+
