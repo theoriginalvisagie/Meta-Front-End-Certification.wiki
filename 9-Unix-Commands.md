@@ -14,7 +14,7 @@ By Using the command line we can perform a couple of the below tasks:
 
 Below are a couple of simple commands to run in a command line interface or CLI.
 
-```cmd
+```sh
 cd // Points to a folder/file
 //ex
 cd ~/Desktop
