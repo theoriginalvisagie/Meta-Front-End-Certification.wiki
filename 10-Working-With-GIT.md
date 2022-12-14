@@ -40,3 +40,18 @@ After you have staged your file and you commit the file to the repo, your file i
 
 ![Screenshot 2022-12-14 100734](https://user-images.githubusercontent.com/67701001/207540495-bb1579e5-3db4-4e2e-9e87-527a73860a17.jpg)
 
+Once you commit a file, it does not mean that your files are on the server just yet. In order for us to get the files to the server we need to run the `git push` command after we ran `git commit`.
+
+## Branches:
+
+In Git, branches are used to create a separate line of development for your code. This allows you to work on new features or bug fixes without affecting the main branch of your code, which is typically the "master" branch. This way, you can work on multiple features at the same time and merge them into the main branch when they are ready. Branches also make it easier to collaborate with other developers, as you can each work on your own branch and then merge your changes together when they are ready.
+
+To create a new branch in Git, you can use the "git branch" command, followed by the name of the new branch. For example, to create a new branch called "my-feature", you would run the following command:
+
+```
+git checkout my-feature
+```
+
+You can then start making changes to your code and committing them to the new branch, using the usual Git commands. When you're ready to merge your changes into the main branch, you can use the "git merge" command to combine the changes from your branch with the main branch.
+
+When you are done making changes and commit the file(s) to the new branch, you can create a pull request so that your teem/peers can review your changes and either accept or decline them.
