@@ -36,4 +36,7 @@ After you have staged your file and you commit the file to the repo, your file i
  - What changed
  - Who changed it.
  - Date and time of the change
- - Reason for the change.
+ - Reason for the change
+
+![Screenshot 2022-12-14 100734](https://user-images.githubusercontent.com/67701001/207540495-bb1579e5-3db4-4e2e-9e87-527a73860a17.jpg)
+
