@@ -16,3 +16,4 @@
  - [Working With GIT](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/10-Working-With-GIT)
 
 # Course 4: HTML & CSS In Depth
+ - [HTML In Depth](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/11-HTML-In-Depth)
