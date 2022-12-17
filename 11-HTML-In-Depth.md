@@ -37,3 +37,5 @@ In the `<main>` part we usually have two more semantic tags called `<section>` a
 In the `<footer>` we add any additional content that we need on our web page.
 
 Here is a [Cheat Sheet](https://learntheweb.courses/topics/html-semantics-cheat-sheet/) to semantic HTML.
+
+## MEtadata:
