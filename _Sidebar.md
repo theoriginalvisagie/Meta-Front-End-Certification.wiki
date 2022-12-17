@@ -14,3 +14,6 @@
  - [Intro To Version Control](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/8-Intro-To-Version-Control)
  - [Unix Commands](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/9-Unix-Commands)
  - [Working With GIT](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/10-Working-With-GIT)
+
+# Course 4: HTML & CSS In Depth
+ - [HTML In Depth](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/11-HTML-In-Depth)
