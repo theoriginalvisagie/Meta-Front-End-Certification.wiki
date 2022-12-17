@@ -55,3 +55,24 @@ git checkout my-feature
 You can then start making changes to your code and committing them to the new branch, using the usual Git commands. When you're ready to merge your changes into the main branch, you can use the "git merge" command to combine the changes from your branch with the main branch.
 
 When you are done making changes and commit the file(s) to the new branch, you can create a pull request so that your teem/peers can review your changes and either accept or decline them.
+
+## Blame:
+
+Git blame is used to see the specifics of a change on a file. It shows the date, time, person and reason for the change.
+
+```
+git blame feature.js
+```
+
+Below is an explanation of the data that come back after running the command.
+
+![Screenshot 2022-12-17 171818](https://user-images.githubusercontent.com/67701001/208248883-8441848b-7820-46ac-8a7a-5ed35e42c385.png)
+
+
+## Forking:
+
+he key difference between branching and forking is that the workflow for forking creates a new repository entirely. Branching cuts a new branch from the same repository each time and each member of the team works on the single repository.
+
+In the diagram below the coolgame repo has been forked by Joe. The entire contents and the history of the repository are now stored in Joe's account on GitHub. Joe is now free to make edits and changes to the repository at his own will. You, the owner of the coolgame repository can continue to work as normal and not know about Joe's edits or changes.
+
+![Screenshot 2022-12-17 172235](https://user-images.githubusercontent.com/67701001/208249032-1775eb80-6f45-464c-bd98-fca570c03c80.png)
