@@ -39,3 +39,26 @@ In the `<footer>` we add any additional content that we need on our web page.
 Here is a [Cheat Sheet](https://learntheweb.courses/topics/html-semantics-cheat-sheet/) to semantic HTML.
 
 ## Metadata:
+
+When a search engine analyses your web page it looks at the html files, media and content. If it finds links, it will follow them until it has gone through all the links. After the analyzing, it will rank the website according to a bunch of criteria. 
+
+Meta tags define metadata about a web page. We add the meta tag the the head of our document.
+```html
+<head>
+  <meta name="author" content="Your Name">
+</head>
+```
+
+The **name** attribute specifies the name of the metadata and the **content** the metadata contained within it. 
+
+[Cheat Sheet](https://www.coursera.org/learn/html-and-css-in-depth/supplement/8QDS1/metadata-cheat-sheet)
+
+## Bare Bone Layout:
+
+Below is a general folder/file layout template for a webpage:
+
+ - index.html
+ - css
+  > style.css
+ - js
+  > js.js
