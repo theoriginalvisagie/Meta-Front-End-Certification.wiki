@@ -116,3 +116,22 @@ Here are some Resources for it:
  - [Meta OGP guide for webmasters](https://developers.facebook.com/docs/sharing/webmasters/)
 
 
+# User Input & Forms:
+
+## Forms & Validation:
+
+We use forms to capture user input. A pit fall that we as developers need to be aware of is the _garbage in, garbage out_ principle. We need to make sure that the data inputted into the form is valid data. We have two forms of validation, client side validation & server side validation.
+
+Client side validation checks for errors when the data is entered into the form. It provides immediate feedback. We either do this with the browser or with JavaScript.
+
+Server side validation checks for errors after the form has been submitted to the server. In general it is more secure as user cannot temper with the form in many ways before it is processed. We can run more complex checks with server side validation.
+
+HTML has a couple of input types to perform client side validation:
+ - `number`
+ - `password`
+ - `email`
+ - `date`
+
+And many [more](https://www.w3schools.com/html/html_form_input_types.asp).
+
+
