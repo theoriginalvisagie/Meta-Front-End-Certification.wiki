@@ -83,6 +83,36 @@ Dashboard layouts are often used in enterprise software for managing various web
 
 You can explore more of these layouts on the bootstrap [examples](https://getbootstrap.com/docs/5.2/examples/) page.
 
+## UX With Meta Tags:
 
+When we share links with other people across social networks, we often see a preview of the link as below:
+
+![Screenshot 2022-12-18 102747](https://user-images.githubusercontent.com/67701001/208288576-cc7f5eea-621b-4db6-a784-5e26687e6f48.png)
+
+We can use meta tags to accomplish this.
+
+The Open Graph Protocol was established to allow web pages to describe themselves to social networks. The meta tags used in Open Graph are also added to the head element in your HTML file, however they are slightly different.
+```html
+<head>
+  <meta property="og:title" content="My first web page">
+</head>
+```
+
+The `property` is used to define the name and the `content` is used to define the value. Each `property` starts with the `og:` tag.
+We have different properties for our meta tags:
+ - `og:title` : Title of the page
+ - `og:type` : Type of content
+ - `og:url` : Web address for page
+ - `og:image` : Image to de displayed
+
+![Screenshot 2022-12-18 103415](https://user-images.githubusercontent.com/67701001/208288795-099bb341-abbc-45c5-9856-4427fb3417bc.png)
+
+There are many more properties that we can use.
+
+Here are some Resources for it:
+ - [Add open graph social metadata- Twitter](https://www.digitalocean.com/community/tutorials/how-to-add-twitter-card-and-open-graph-social-metadata-to-your-webpage-with-html)
+ - [Open graph protocol](https://ogp.me/)
+ - [Using open graph protocol on website](https://www.freecodecamp.org/news/what-is-open-graph-and-how-can-i-use-it-for-my-website/)
+ - [Meta OGP guide for webmasters](https://developers.facebook.com/docs/sharing/webmasters/)
 
 
