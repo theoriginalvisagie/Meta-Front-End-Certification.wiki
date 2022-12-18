@@ -134,4 +134,31 @@ HTML has a couple of input types to perform client side validation:
 
 And many [more](https://www.w3schools.com/html/html_form_input_types.asp).
 
-
+Here is a simple example of a from:
+```html
+<form action="">
+    <div>
+        <label for="user_first_name">First Name:</label><br>
+        <input type="text" name="user_first_name" id="user_first_name">
+    </div>
+    <div>
+        <label for="user_last_name">Last Name:</label><br>
+        <input type="text" name="user_last_name" id="user_last_name">
+    </div>
+    <div>
+        <label for="user_email">Email:</label><br>
+        <input type="email" name="user_email" id="user_email">
+    </div>
+    <div>
+        <label for="user_password">Password:</label><br>
+        <input type="password" name="user_password" id="user_password">
+    </div>
+    <div>
+        <label for="user_confirm_password">Confirm Password:</label><br>
+        <input type="password" name="user_confirm_password" id="user_confirm_password">
+    </div>
+    <div>
+        <button type="submit">Sign Up</button>
+    </div>
+</form> 
+```
