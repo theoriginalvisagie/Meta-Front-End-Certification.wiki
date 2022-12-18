@@ -162,3 +162,20 @@ Here is a simple example of a from:
     </div>
 </form> 
 ```
+
+To make a field required we can add the `required` attribute to the fields that need to be:
+```html
+<input type="email" name="user_email" id="user_email" required>
+```
+
+We can also provide a minimum and a maximum length for the text fields:
+```html
+<input type="password" name="user_password" id="user_password" required minlength="3" maxlength="5">
+```
+
+We can use CSS to turn an invalid input type to red when the data entered is invalid:
+```css
+input:focus:invalid{
+  border: 2px solid red;
+}
+```
