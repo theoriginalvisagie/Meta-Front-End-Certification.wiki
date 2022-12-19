@@ -1,3 +1,83 @@
 # Creating Layouts:
 
 ## CSS Web Layout:
+
+Layouts are one of the most important things to understand when budling a webpage. CSS layouts are all about organizing content on a web page. 
+The `display` property is important to us as it dictates how the elements on an HTML page are displayed i.e. _inline_ or _block_
+
+![Screenshot 2022-12-19 171422](https://user-images.githubusercontent.com/67701001/208457940-d2c273f9-7a7d-413e-8b4d-27d3125e5486.png)
+
+
+Flex box is short for flexible box model and it was introduced before the grid layout. For example, the flex box property with an `id` named _sample_ contains the `display` property with `flex` as its value, flex box adds responsiveness to CSS with float elements and positioning one dimensional refers to the fact that a given flex box container will arrange items in either a column or a row along its axis. 
+
+```css
+#sample{
+  display: flex;
+}
+```
+
+CSS `grid` is similar to the flex box except it creates a two dimensional grid along both the row and column axes. For example, the grid rules for the sample `id` can be added after adding the display property with the grid as its value while the grid increases dimensionality and helps to create an advanced layout with relative ease. It can also lead to increased complications later if the element rules are not systematically defined.
+```css
+#sample{
+  display: grid;
+}
+```
+
+Flexbox:
+
+Much like the div and box container that you can create using HTML, flexbox is a type of container. Flexbox can overcome the limitations caused by containers such as block and inline because it does a better job of scaling over larger web pages and also provides more dynamic control of the containers. This is because it can grow, shrink and align the items inside it which give better control to the programmer over the contents and styling of the items inside the container. 
+
+Flexbox is single-dimensional, which means you can align it either along a row or a column and it is set to row alignment by default. There are two axes, the main and cross-axis, much like the x and y-axis used in coordinate geometry.
+
+ For the items present inside the flexbox container, the placement starts from the top-left corner moving along the main or horizontal axis. When the row is filled, the items continue to the next row. Note that with the help of a property called flex-direction, you can instead flip the main axis to run vertically and the cross axis will then be horizontal.
+
+![Screenshot 2022-12-19 174033](https://user-images.githubusercontent.com/67701001/208463682-eb3e83bd-b883-4cbe-9411-26cd78a7ccd9.png)
+
+Below is an example:
+
+`HTML` file:
+```html
+<body>
+  <div class="flex-container">
+    <div class="box box1">  One..</div>
+    <div class="box box2">  Two..</div>
+    <div class="box box3">  Three..</div>
+    <div class="box box4">  Four..</div>
+    <div class="box box5">  Five..</div>
+    <div class="box box6">  Six..</div>
+    <div class="box box7">  Seven..</div>
+  </div>
+</body>
+```
+
+`CSS` file:
+```css
+.box{
+    background-color: aquamarine;
+    border-radius: 5px;
+    margin: 2px;
+    padding: 10px;
+}
+
+.flex-container{
+    display: flex;
+}
+```
+
+Here is a [Cheat Sheet](https://css-tricks.com/snippets/css/a-guide-to-flexbox/).
+
+## Units Of Measurement:
+A web page, as you know it, is two-dimensional. In other words, it has width and height. There are a number of other ways you can express this such as vertical and horizontal, length and breadth, x and y axis and so on. Another property of a web page is its size which can either be static or dynamic. When you’ve encountered enough CSS code, you will note a number of different ways in which the values for the same property can be declared using different units of measurement. Most of these units of measurement are used to account for the dynamism and dimensionality of a web page. 
+
+### Absolute Units:
+Absolute units are constant across different devices and have a fixed size. They are useful for activities like printing a page. 
+
+| Unit | Name | Comparison |
+|------|------|------------|
+||||
+||||
+||||
+||||
+||||
+||||
+||||
