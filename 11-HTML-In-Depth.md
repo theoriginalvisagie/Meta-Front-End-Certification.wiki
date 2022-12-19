@@ -218,3 +218,16 @@ THere are hundereds of form elemts we can use, below are a couple of examples.
 ```
 
 # Media Elements:
+
+## Video & Audio:
+
+HTML `<video>` and `<audio>` tags are used to display video and audio files in the web browser.
+```html
+<video width="320" height="240" controls>
+  <source src="https://www.youtube.com/watch?v=dQw4w9WgXcQ" type="video/mp4">
+</video>
+
+<audio loop controls>
+  <source src="https://open.spotify.com/track/4cOdK2wGLETKBW3PvgPWqT?si=d7ba551889bd463d" type="audio/ogg">
+</audio>
+```
