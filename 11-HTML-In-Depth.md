@@ -231,3 +231,8 @@ HTML `<video>` and `<audio>` tags are used to display video and audio files in t
   <source src="https://open.spotify.com/track/4cOdK2wGLETKBW3PvgPWqT?si=d7ba551889bd463d" type="audio/ogg">
 </audio>
 ```
+
+## Canvas:
+
+The canvas element can be used to do 2d animations within it and it will be rendered in your browser.
+```
