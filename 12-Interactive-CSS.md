@@ -23,7 +23,7 @@ CSS `grid` is similar to the flex box except it creates a two dimensional grid a
 }
 ```
 
-Flexbox:
+## Flexbox:
 
 Much like the div and box container that you can create using HTML, flexbox is a type of container. Flexbox can overcome the limitations caused by containers such as block and inline because it does a better job of scaling over larger web pages and also provides more dynamic control of the containers. This is because it can grow, shrink and align the items inside it which give better control to the programmer over the contents and styling of the items inside the container. 
 
@@ -98,3 +98,6 @@ When you create a web page, you will almost never have only a single element pre
 |vmin|1% of the smaller dimension of viewport.|
 |vmax|1% of the larger dimension of viewport.|
 |%|Denotes a percentage value in relation to its parent element. |
+
+## Grid:
+
