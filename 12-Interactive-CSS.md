@@ -87,10 +87,14 @@ When you create a web page, you will almost never have only a single element pre
 
 |Unit|Description and relativity|
 |----|--------------------------|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|em|Font size of the parent where present.|
+|ex|x-co-ordinate or height of the font element.|
+|ch|Width of the font character.|
+|rem|Font size of the root element.|
+|lh|Value computed for line height of parent element. |
+|rlh|Value computed for line height of root element which is <html>. |
+|vw|1% of the viewport width.|
+|vh|1% of the viewport height.|
+|vmin|1% of the smaller dimension of viewport.|
+|vmax|1% of the larger dimension of viewport.|
+|%|Denotes a percentage value in relation to its parent element. |
