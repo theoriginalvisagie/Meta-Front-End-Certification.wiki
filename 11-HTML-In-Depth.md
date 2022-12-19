@@ -179,3 +179,20 @@ input:focus:invalid{
   border: 2px solid red;
 }
 ```
+
+## Radio Buttons:
+
+Radio buttons are a convenient way to surface a bunch of options to a user which they can only select one option of the commination presented:
+```html
+<fieldset>
+  <input type="radio" value="2" name="size"> 2 people
+  <input type="radio" value="4" name="size"> 4 people
+  <input type="radio" value="6" name="size"> 6 people
+</fieldset>
+<fieldset>
+  <input type="radio" value="indoors" name="location"> Indoors
+  <input type="radio" value="outdoors" name="location"> Outdoors
+</fieldset>
+```
+
+Here is a [Cheat Sheet](https://www.codecademy.com/learn/fecp-22-building-interactive-websites/modules/wdcp-22-html-forms/cheatsheet) to form elements:
