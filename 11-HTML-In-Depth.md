@@ -195,4 +195,24 @@ Radio buttons are a convenient way to surface a bunch of options to a user which
 </fieldset>
 ```
 
-Here is a [Cheat Sheet](https://www.codecademy.com/learn/fecp-22-building-interactive-websites/modules/wdcp-22-html-forms/cheatsheet) to form elements:
+Here is a [Cheat Sheet](https://www.codecademy.com/learn/fecp-22-building-interactive-websites/modules/wdcp-22-html-forms/cheatsheet) to form elements.
+
+## More Form Elements:
+
+THere are hundereds of form elemts we can use, below are a couple of examples.
+
+### Range Selection:
+```html
+<lable for="booking_people">Number of People</lable>
+<input type="range" id="booking_people" name="booking_people" min="1" max="8" value="4" oninput="this.nextElementSibling.value=this.value">
+<output>4</output>
+```
+
+### Datalists
+```html
+<input id="booking_location" name="booking_location" list="locations">
+<datalist id="locations">
+  <option value="Downtown">Downtown</option>
+  <option value="Uptown">Uptown</option>
+</datalist>
+```
