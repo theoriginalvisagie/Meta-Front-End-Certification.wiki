@@ -100,4 +100,15 @@ When you create a web page, you will almost never have only a single element pre
 |%|Denotes a percentage value in relation to its parent element. |
 
 ## Grid:
+CSS Grid layouts are important when it comes to designing a good webpage. This is because layouts are a way to provide visual cues for a user by organizing relevant content to make it easier to comprehend. CSS Grids are two-dimensional design layouts that are responsive and compatible with browser variations.
 
+![Screenshot 2022-12-20 113328](https://user-images.githubusercontent.com/67701001/208633400-e4bfff1f-a323-4f87-b2a4-ff0b5dc03c98.png)
+
+Below is a grid that created a grid with three rows and two rows:
+```css
+.container{
+    display: grid;   
+    grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 2fr 1fr;
+}
+```
