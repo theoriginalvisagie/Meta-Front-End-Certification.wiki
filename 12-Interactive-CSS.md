@@ -186,3 +186,42 @@ Some examples of common pseudo-classes:
 |`:visited`|Used to select a link that has been visited by the user.|
 |`:first-child`|Used to select the first child element of its parent.|
 |`:last-child`|Used to select the last child element of its parent.|
+
+
+# CSS Effects:
+
+We have tons of effects in CSS, one of which is Animations. With some practice, CSS can create outstanding effects to your webpage. 
+
+## Text Effects:
+
+The effects developers use on text items on a web page are chosen mainly because of their styling and layout style. Interesting effects can be created by combining these with other CSS properties. 
+
+The visual representation of text content can be changed by four main properties: text-transform, font-style, font-weight and text-decoration.
+
+## Keyframe:
+
+The `@keyframe` rule in CSS allows you to create animations by defining the styles at various points in the animation timeline. The @keyframes rule is used to specify the styles for each keyframe in the animation.
+
+Here's an example of how you can use the @keyframes rule to create a simple animation that fades an element in and out:
+```css
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+```
+
+This creates a keyframe animation called "fadeInOut" that changes the element's opacity from 0 to 1 at the 50% mark, and back to 0 at the end of the animation.
+
+To apply the animation to an element, you can use the animation property in your CSS:
+```css
+.fade-element {
+  animation: fadeInOut 3s ease-in-out infinite;
+}
+```
