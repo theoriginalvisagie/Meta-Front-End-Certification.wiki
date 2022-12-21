@@ -230,7 +230,7 @@ To apply the animation to an element, you can use the animation property in your
 
 CSS does not handle errors the same way as other languages, for more accurate errors we need 3rd party libraries. One such is the **stylelint** extension for VS Code.
 
-After you have installed it add a file called `stylelinttrc.json` to your project directory and add the following to it:
+After you have installed it add a file called `.stylelinttrc.json` to your project directory and add the following to it:
 ```json
 { 
   "rules": { 
