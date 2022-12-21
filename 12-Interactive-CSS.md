@@ -112,3 +112,30 @@ Below is a grid that created a grid with three rows and two rows:
     grid-template-rows: 2fr 1fr;
 }
 ```
+
+## Selectors:
+
+CSS selectors corresponds to elements or elements groups in a HTML document. We know of the `name`, `id` and `class` selectors. There are a couple of other selectors we can use.
+
+The _atribute_, `attr` selector match the attribute of a given element:
+```css
+a[class]{
+  color: darkgreen;
+}
+
+a[href*="meta"]{
+   color: darkgreen;
+}
+```
+
+The next is the _nth-of-type_ and _nth-child_ selectors. They target the nth type of a specific parent.
+
+```css
+li:nth-of-type(2){
+  color: aqua;
+}
+
+li:nth-child(2){
+  color: aqua;
+}
+```
