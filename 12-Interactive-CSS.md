@@ -139,3 +139,35 @@ li:nth-child(2){
   color: aqua;
 }
 ```
+
+The _adjacent sibling combinator_ is used to select an element that is the sibling of another element and immediately follows it in the document tree. The adjacent sibling combinator is represented by the `+` symbol.
+
+```css
+h1 + p {
+  color: red;
+}
+```
+
+The _general sibling combinator_ is used to select an element that is the sibling of another element, but may not be immediately adjacent to it in the document tree. The general sibling combinator is represented by the `~` symbol.
+
+```css
+div.warning ~ p {
+  font-weight: bold;
+}
+```
+
+The _descendant combinator_ is used to select an element that is a descendant of another element. A descendant is an element that is a child, grandchild, great-grandchild, and so on of the element specified in the selector. The descendant combinator is represented by a single space character.
+
+```css
+div p {
+  color: red;
+}
+```
+
+The _child combinator_ is used to select an element that is a direct child of another element. A direct child is an element that is immediately nested within another element, with no other elements in between. The child combinator is represented by the `>` symbol.
+
+```css
+div > p {
+  color: red;
+}
+```
