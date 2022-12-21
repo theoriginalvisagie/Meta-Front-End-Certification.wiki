@@ -226,7 +226,7 @@ To apply the animation to an element, you can use the animation property in your
 }
 ```
 
-#Debuggin:
+# Debugging:
 
 CSS does not handle errors the same way as other languages, for more accurate errors we need 3rd party libraries. One such is the **stylelint** extension for VS Code.
 
