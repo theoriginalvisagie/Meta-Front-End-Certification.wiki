@@ -171,3 +171,18 @@ div > p {
   color: red;
 }
 ```
+
+## Pseudo-classes:
+
+Pseudo-classes are used to select elements based on their state or characteristics, rather than their type, class, or ID. Pseudo-classes are indicated by a colon (`:`) followed by the name of the pseudo-class.
+
+Some examples of common pseudo-classes:
+
+|class|use|
+|-----|---|
+|`:hover`|Used to select an element when the user's mouse pointer is hovering over it.|
+|`:active`|Used to select an element when it is in an active state, such as when it is being clicked or pressed.|
+|`:focus`|Used to select an element that has focus, such as a form input that is currently being edited by the user.|
+|`:visited`|Used to select a link that has been visited by the user.|
+|`:first-child`|Used to select the first child element of its parent.|
+|`:last-child`|Used to select the last child element of its parent.|
