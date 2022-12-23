@@ -1,0 +1,104 @@
+# Intro To React:
+
+React is a declarative, efficient, and flexible JavaScript library for building user interfaces. It lets you compose complex UIs from small and isolated pieces of code called “components”.
+
+Most websites are built off of components, a bunch of components put together form a more complex structure of components which in turn forms a web page.
+
+![Screenshot 2022-12-23 121729](https://user-images.githubusercontent.com/67701001/209318168-46cd0101-b3ba-4e4e-815a-4423a8a9ddfc.png)
+
+React makes use of what we call **state**. State is the values of all variables your app is working with at any given point in time.
+
+There are tons of React based apps, Facebook, Instagram and Netflix are just a few of them out there.
+
+React apps are built using modern JavaScript features, which are commonly known as ES6. Developers use React to develop Singe Page Applications. And you can also develop mobile applications with React Native.
+
+React is a UI library, and you will encounter that many times you will need to add other packages to your React application. A package in JavaScript contains all the files needed for a module. To install these packages effectively and manage their dependencies you can use a package manager like NPM (Node Package Manager).
+
+You can install npm by installing Node.js, which will then automatically install npm.
+
+## Modules:
+
+Modules can help you to save and access your code in a more structured way, and in this reading, you'll learn about some foundational concepts of working with JavaScript modules.
+
+In JavaScript, a module is simply a file.
+
+The purpose of a module is to have more modular code, where you can work with smaller files, and import and export them so that the apps you build are more customizable and have more composable parts.
+
+A module can be as simple as a single function in a separate file.
+
+Say that you have a file named `addTwo.js` that contains only the below code.
+```js
+function addTwo(a, b) {
+    console.log(a + b);
+}
+```
+
+How would you make this file a JavaScript module?
+
+All that you would need to do to make it a JavaScript module is use the export syntax.
+
+There is more than one way to export a module in JavaScript. While all the various syntactical differences are not listed, here are a few examples that will cover all the ways that the importing and exporting of JavaScript modules.
+
+You can have **one default export** per JavaScript module.
+
+Using the above `addTwo.js` file as an example, here are two ways to perform a default export:
+```js
+export default function addTwo(a, b) {
+    console.log(a + b);
+}
+```
+Here's an alternative syntax:
+```js
+function addTwo(a, b) {
+    console.log(a + b);
+}
+
+export default addTwo;
+```
+
+**Named exports** are a way to export only certain parts of a given JavaScript file.
+
+In contrast with default exports, you can export as many items from any JavaScript file as you want.
+
+In other words, there can be only one default export, but as many named exports as you want.
+
+```js
+export function addTwo(a, b) {
+    console.log(a + b);
+}
+
+export function addThree(a + b + c) {
+    console.log(a + b + c);
+}
+
+/*===============[OR]===============*/
+
+function addTwo(a, b) {
+    console.log(a + b);
+}
+
+function addThree(a + b + c) {
+    console.log(a + b + c);
+}
+
+export { addTwo, addThree };
+```
+
+Just like when exporting modules in JavaScript, there are several ways to **import** them. The exact syntax depends on how the module was exported.
+
+Say that you have two modules in a folder. The first module is `addTwo.js` and the second module is `mathOperations.js`. You want to import the `addTwo.js` module into the `mathOperations.js` module.
+
+```js
+// addTwo.js module:
+function addTwo(a, b) {
+    console.log(a + b);
+}
+
+export default addTwo;
+```
+
+```js
+import addTwo from "./addTwo";
+
+// the rest of the mathOperations.js code goes here
+```
