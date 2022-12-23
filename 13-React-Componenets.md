@@ -102,3 +102,20 @@ import addTwo from "./addTwo";
 
 // the rest of the mathOperations.js code goes here
 ```
+
+## Additional Resources:
+ - [nodejs.org](https://nodejs.org/en/)
+ - [npmjs.com](https://www.npmjs.com/)
+ - [reactjs.org](https://reactjs.org/)
+ - [create-react-app](https://create-react-app.dev/)
+
+## React in VS Code:
+In VS Code, click on View, Terminal to open the built-in terminal.
+
+```npm
+npm init react-app firstapp
+```
+
+If you follow the suggestions from the above output, you'll run: `cd firstapp`, and then `npm start`.
+
+Opening a browser with the address bar pointing to `http://localhost:3000/`, will show the page in your browser.
