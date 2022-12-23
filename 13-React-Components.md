@@ -119,3 +119,43 @@ npm init react-app firstapp
 If you follow the suggestions from the above output, you'll run: `cd firstapp`, and then `npm start`.
 
 Opening a browser with the address bar pointing to `http://localhost:3000/`, will show the page in your browser.
+
+## Components:
+
+React is largely driven by components. Components are reusable pieces of code that can be used multiple times and easily inserted anywhere you need them. A key advantage is that many developers can work on the same code without interfering with the other.
+
+![Screenshot 2022-12-23 164156](https://user-images.githubusercontent.com/67701001/209353662-876a991f-aeaa-4211-afbf-5d5a5141479c.png)
+
+React components work similar to JavaScript functions. In React there are two types of components, _Functional_ and _Class_ components.
+
+```jsx
+// Functional
+function Welcome(){
+  return <h1>"Hello"</h1>
+};
+
+// Class
+class Welcome extends React.Componenet
+{
+  render(){
+    return <h1>"Hello"</h1>
+  };
+};
+```
+
+Every React App must contain one component and it is referred to as the _root_ component.
+
+![Screenshot 2022-12-23 165022](https://user-images.githubusercontent.com/67701001/209355059-cf86095d-e680-4cb0-bc2f-81613ca763fe.png)
+
+React is scripted using JSX, JSX is just a syntax extension to JavaScript. JSX looks similar to HTML. You can think of JSX as a combination between HTML and JavaScript.
+
+To Create a new Component. We create a file with the component name, i.e. `Heading.js`. All component names need to be capitalized. Inside `App.js` declare a function called `Heading()` as in the example below.
+
+```jsx
+function Heading(){
+  let Title = "This is some heading text";
+  return (
+    <h1>{title}</h1>
+  );
+};
+```
