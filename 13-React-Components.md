@@ -159,3 +159,28 @@ function Heading(){
   );
 };
 ```
+
+## Creating React Components:
+
+Navigate to a folder you wish to use for your React App and run the following code in the terminal inside VS Code:
+```bash
+npm init react-app
+```
+
+Once the app has finished building you can run `npm start` to start the app.
+
+We are going to work in the `src` folder. Open up the `App.js` file and remove all the code within the `App()` function. If you save your code you will see that your app is now blank.
+
+We then add a function called `Header()`:
+```jsx
+function Header(){
+  return <h1>Hello World</h1>;
+};
+```
+
+After that we have to call our `Header()` function inside the `App()` function for it to appear on screen:
+```jsx
+function App() {
+  return <Header/>;
+}
+```
