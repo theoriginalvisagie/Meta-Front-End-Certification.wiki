@@ -207,3 +207,66 @@ import App from './App'
 
 ```
 
+# Component Use & Styling:
+
+## Props:
+
+Just as in JavaScript where we pass parameters into the function we can do the same in React:
+```jsx
+function Header(props){
+  render(
+    <h1>{this.props}</h1>
+  );
+};
+```
+
+Props allow you to pass data from one component to another. Below is an example:
+
+`index.js`
+```jsx
+ReactDOM.createRoot(
+  document.querySelctor("#root")
+).render(<App title="Welcome" />)
+```
+
+`App.js`
+```jsx
+export function App(props){
+  return (
+    <h1>{props.title}</h1>
+  );
+};
+```
+
+Props are data objects, this means we can pass a multitude of different data types. We use props to make our app more dynamic.
+
+## JSX:
+
+JSX has an advantage, expressiveness. JSX allows us to write HTML directly inside JavaScript. We an insert specific JSX expressions such as variables and props. Below is some code to showcase this:
+```jsx
+function Jsxlist(props){
+  return(
+    <ul>
+      <li>{props.name}</li>
+      <li>{"he" + "llo"}</li>
+      <li>{2 + 4}</li>
+      <li>{2 < 1}</li>
+    </ul>
+  );
+};
+
+```
+
+An important part of JSX is, your elements need to wraped inside a top level element:
+```jsx
+function Header(){
+  return(
+    <div>
+      <h1>{props.name}</h1>
+      <h2>{props.name}</h2>
+    </div>
+  );
+};
+```
+
+We can either use `<div>` or wat React calls a fragment, `<></>`.
