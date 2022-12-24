@@ -184,3 +184,26 @@ function App() {
   return <Header/>;
 }
 ```
+
+## Folder Structure:
+
+Whenever you create a new React App, it builds and creates a bunch of default folders and files. On the top level we have the following folders:
+ - node_modules: This is a "repo" for all the modules in the app.
+ - public: Assets that get displayed to the users. `index.html1 is the important file
+ - src: All components and files for the app to function.
+
+## Importing Components:
+
+We can create our components in a folder we create called `components` within the `src` folder. We can think of our JS files as _Modules_. We have two types of exports, _Default exports_ and _Named exports_. Default exports are used when the function name is the same as the file name and named exports are used when you want to export different functions within a file.
+
+Modules are a combination of components.
+
+We need to import our components in order for us to use them. Below is a simple example;
+```jsx
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+
+import App from './App'
+
+```
+
