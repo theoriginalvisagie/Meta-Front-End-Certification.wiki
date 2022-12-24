@@ -270,3 +270,74 @@ function Header(){
 ```
 
 We can either use `<div>` or wat React calls a fragment, `<></>`.
+
+## Props & Children:
+
+There is also a special prop known as `props.children`, which is automatically passed to every component. To understand the concept of `props.children`, consider the following real-life situation: you have a couple of apples, and you have a couple of pears. You'd like to carry the apples some distance, so obviously, you'll use a bag.
+
+It's not a "bag for apples". It's not a "bag for pairs". It's just a bag. Nothing about this bag makes it such that it needs to be referred to as a bag in which you'd only and always carry apples, nor a bag in which you'd only and always carry pears.
+
+In a way, the bag "doesn't care" if it is used to carry apples or pears. Nothing about the bag changes. There are no changes in the bag's material, size, shape, or color - because it can handle apples or pears being carried inside of it, without issues.
+
+Consider the following components:
+```jsx
+function Apples(props) {
+  return (
+    <div className="promo-section">
+        <div>
+            <h2>These apples are: {props.color}</h2>
+            </div>
+            <div>
+            <h3>There are {props.number} apples.</h3>
+        </div>
+    </div>
+  )
+}
+export default Apples
+
+function Pears(props) {
+  return (
+    <h2>I don't like pears, but my friend, {props.friend}, does</h2>
+  )
+}
+```
+
+Now, the question is this: Let's say you want to have a Bag component, which can be used to "carry" Apples or Pears. How would you do that?
+
+This is where `props.children` comes in.
+
+You can define a `Bag` component as follows:
+
+```jsx
+function Bag(props) {
+    const bag = {
+        padding: "20px",
+        border: "1px solid gray",
+        background: "#fff",
+        margin: "20px 0"
+    }
+    return (
+        <div style={bag}>
+            {props.children}
+        </div>
+    )
+}
+export default Bag
+```
+It adds a wrapping div with a specific styling, and then gives it props.children as its content.
+
+Here's how you'd render the `Bag` component with the `Apples` component as its `props.children`:
+```jsx
+<Bag children={<Apples color="yellow" number="5" />} />
+```
+
+You can even have multiple levels of nested JSX elements, or a single JSX element having multiple children, such as, for example:
+```jsx
+<Trunk>
+    <Bag>
+        <Apples color="yellow" number="5" />
+        <Pears friend="Peter" />
+    </Bag>
+</Trunk>
+```
+So, in the above structure, there's a Trunk JSX element, inside of which is a single Bag JSX element, holding an Apples and a Pairs JSX element.
