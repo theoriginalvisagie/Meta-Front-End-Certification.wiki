@@ -341,3 +341,84 @@ You can even have multiple levels of nested JSX elements, or a single JSX elemen
 </Trunk>
 ```
 So, in the above structure, there's a Trunk JSX element, inside of which is a single Bag JSX element, holding an Apples and a Pairs JSX element.
+
+## Styling JSX Elements:
+There are various ways to style JSX elements.
+
+Probably the simplest way to do this is using the link HTML element in the head of the index.html file in which your React app will mount.
+
+The `href` attribute loads some CSS styles, probably with some CSS classes, and then, inside the function component's declarations, you can access those CSS classes using the `className` attribute.
+
+Another way to add CSS styles to components is using inline styles.
+```jsx
+function Promo(props) {
+    return (
+        <div className="promo-section">
+            <div>
+                <h1 style={{color:"tomato", fontSize:"40px", fontWeight:"bold"}}>
+                    {props.heading}
+                </h1>
+            </div>
+            <div>
+                <h2>{props.promoSubHeading}</h2>
+            </div>
+        </div>
+    );
+}
+
+export default Promo;
+```
+
+Besides inlining a style object literal, you can also save it in a variable, and then use that variable instead of passing an object literal.
+
+That gives you an updated Promo component, with the styles object saved as a JavaScript variable:
+```jsx
+function Promo(props) {
+
+const styles = {
+    color: "tomato",
+    fontSize: "40px"
+}
+
+return (
+        <div className="promo-section">
+            <div>
+                <h1 style={styles}>
+                    {props.heading}
+                </h1>
+            </div>
+            <div>
+                <h2>{props.promoSubHeading}</h2>
+            </div>
+        </div>
+    );
+}
+```
+
+## Arrow Function:
+
+Arrow functions are a core feature of the ES6 version of JavaScript. One of the main benefits of using arrow functions is its shorter syntax. The following code:
+```jsx
+function Nav(props) {
+    return (
+        <ul>
+            <li>{props.first}</li>
+        </ul>
+    )
+}
+```
+
+Ca be rewritten as follows:
+```jsx
+const Nav = (props) => {
+    return (
+        <ul>
+            <li>{props.first}</li>
+        </ul>
+    )
+}
+```
+So, the way to think about this is the following:
+
+ - The arrow itself can be thought of as the replacement for the function keyword. 
+ - The parameters that this arrow function accepts are listed before the arrow itself. 
