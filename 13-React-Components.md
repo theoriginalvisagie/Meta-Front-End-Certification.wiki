@@ -421,4 +421,52 @@ const Nav = (props) => {
 So, the way to think about this is the following:
 
  - The arrow itself can be thought of as the replacement for the function keyword. 
- - The parameters that this arrow function accepts are listed before the arrow itself. 
+ - The parameters that this arrow function accepts are listed before the arrow itself.
+
+## Embedded Expressions:
+
+Embedded expressions allow JavaScript value to be inserted into HTML or React element:
+```jsx
+function formatName(firstname, lastname){
+  return firstname + " " + lastname;
+}
+
+const result = <p>{formatName("Jane","Wilson")}</p>;
+``` 
+
+We can use these expressions for attributes as well:
+```jsx
+const url = "photo.jpg";
+const result = <img src={url}></img>;
+```
+
+## Ternary Expressions In JSX:
+A ternary operator in JavaScript uses two district characters: the first one is the question mark, that is, the `?` character. To the left of the `?` character, you put a _condition that you'd like to check for_. 
+```js
+name == Bob ? "Yes, it is Bob" : "I don't know this person";
+```
+
+The above example can be used as follows in JSX:
+```jsx
+function Example() {
+    return (
+        <div className="heading">
+            <h1>{Math.random() >= 0.5 ? "Over 0.5" : "Under 0.5"}</h1>
+        </div>
+    );
+};
+```
+
+Another way to work with an expression in JSX is to invoke a function. Function invocation is an expression because every expression returns a value, and function invocation will always return a value, even when that return value is `undefined`.
+```jsx
+function Example3() {
+
+    const getRandomNum = () => Math.floor(Math.random() * 10) + 1
+
+    return (
+        <div className="heading">
+            <h1>Here's a random number from 0 to 10: { getRandomNum() }</h1>
+        </div>
+    );
+};
+```
