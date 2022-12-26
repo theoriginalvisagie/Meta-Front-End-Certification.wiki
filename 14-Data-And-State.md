@@ -41,3 +41,4 @@ function Btn(){
 There are 2 steps we need to take when adding event listeners to elements.
  - "Plug into" HTML element on which to listen for an event.
  - Use addEventListener method on the document object.
+
