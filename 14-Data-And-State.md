@@ -84,3 +84,38 @@ In React, data flow is a one-way street. Sometimes it's said that the data flow 
 The two main benefits of this unidirectional data flow are that it allows developers to:
  - comprehend the logic of React apps more quickly and 
  - simplify the data flow. 
+
+All the data in React can be divided into **props** data and **state** data. Props data is data outside the components that it receives and works with but cannot mutate. State data is data inside the components that it controls and can mutate.
+
+The prop data are belongs to the parent that renders the components. The state data belongs to the component itself.
+
+## Hooks:
+
+One key benefit of hooks is that they solve the problem of unnecessary code reuse across components. Hooks are functions that were introduced in React version 16.8. They let you hook into React state and lifestyle features from components.
+
+Let’s say you have a component with an input text field. The user can type into this text field. The component needs to keep track of what the user types within this text field. You can add state and use the useState hook, to hold the string.
+
+As the user keeps typing, the local state that holds the string needs to get updated with the latest text that has been typed.
+```jsx
+import { useState } from 'react';
+
+export default function InputComponent() { 
+  const [inputText, setText] = useState('hello'); 
+
+  function handleChange(e) { 
+    setText(e.target.value); 
+  } 
+
+  return ( 
+    <> 
+      <input value={inputText} onChange={handleChange} /> 
+      <p>You typed: {inputText}</p> 
+      <button onClick={() => setText('hello')}> 
+        Reset 
+      </button> 
+    </> 
+  ); 
+} 
+```
+
+Keep in mind that the inputText here is local state and is local to the InputComponent. This means that outside of this component, inputText is unavailable and unknown. In React, state is always referred to the local state of a component.
