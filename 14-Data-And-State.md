@@ -119,3 +119,28 @@ export default function InputComponent() {
 ```
 
 Keep in mind that the inputText here is local state and is local to the InputComponent. This means that outside of this component, inputText is unavailable and unknown. In React, state is always referred to the local state of a component.
+
+## State:
+It helps to think of State as a component's internal data that determines the current behavior of a component. It's often used to store data that affects the behavior of a component. States is important because it allows components to stay in sync with each other and ensure that your app behaves as intended, for example, if one component updates its State, all other components that depend on that state will automatically update too.
+
+Below is an example of what stateless & stateful component:
+```jsx
+//Stateless
+function App(){
+  return <h1>A stateless Component</h1>
+}
+
+//Stateful
+function App(){
+  const[word,setWord] = React.useState("hello");
+  return(
+    <div>
+      <h1>A sate value: {word}</h1>
+    </div>
+  );
+}
+```
+Hooks allow developers to hook into some otherwise inaccessible functionality. For example, to access the State object you would use the useState hook.
+
+## Managing State:
+
