@@ -42,3 +42,45 @@ There are 2 steps we need to take when adding event listeners to elements.
  - "Plug into" HTML element on which to listen for an event.
  - Use addEventListener method on the document object.
 
+# Data & Events:
+
+When working with data we need to take into consideration how to keep it up to date and dynamic. Fortunately there are a couple of ways we can do this.
+
+## Parent-child Data Flow:
+
+Consider the following, you have built an online store and need to make sure that certain data, such as discounts can be updated dynamically. Here is how we will do it:
+
+`Promo Component`
+```jsx
+const data = {
+  heading = "99% off all items!"
+  callToAction = "Everything ,must go!"
+}
+
+function Promo(){
+  return(
+    <div>
+      <PromoHeading 
+        heading={data.heading}
+        callToAction={data.callToAction}
+      />
+    </div>
+  );
+}
+```
+
+`PromoHeading Component`
+```jsx
+function PromoHeading(props){
+  return(
+    <h1>{props.heading}</h1>
+    <h2>{props.callToAction}</h2>
+  );
+}
+```
+
+In React, data flow is a one-way street. Sometimes it's said that the data flow is unidirectional. Put differently, the data in React flows from a parent component to a child component. The data flow starts at the root and can flow to multiple levels of nesting, from the root component (parent component) to the child component, then the grandchild component, and further down the hierarchy.
+
+The two main benefits of this unidirectional data flow are that it allows developers to:
+ - comprehend the logic of React apps more quickly and 
+ - simplify the data flow. 
