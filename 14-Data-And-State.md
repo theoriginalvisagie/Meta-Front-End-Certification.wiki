@@ -143,4 +143,59 @@ function App(){
 Hooks allow developers to hook into some otherwise inaccessible functionality. For example, to access the State object you would use the useState hook.
 
 ## Managing State:
+As for React applications grow in complexity, so too can the complexity of managing state across components. As a result, we need a way to manage state in our application. The question arises about how can we pass data between sibling components.
 
+Prop drilling is a commonly used term to describe having to pass Stage 3 props in several layers of components, from the parent to the child, to the grandchild, and so on.
+
+Here is a very simple app that focuses on the process of props passing through several components:
+```jsx
+function Main(props) { 
+  return <Header msg={props.msg} />; 
+};
+
+function Header(props) { 
+  return ( 
+    <div style={{ border: "10px solid whitesmoke" }}> 
+      <h1>Header here</h1> 
+      <Wrapper msg={props.msg} /> 
+    </div> 
+  ); 
+};
+
+function Wrapper(props) { 
+  return ( 
+    <div style={{ border: "10px solid lightgray" }}> 
+      <h2>Wrapper here</h2> 
+      <Button msg={props.msg} /> 
+    </div> 
+  ); 
+};
+
+function Button(props) { 
+  return ( 
+    <div style={{ border: "20px solid orange" }}> 
+      <h3>This is the Button component</h3> 
+      <button onClick={() => alert(props.msg)}>Click me!</button> 
+    </div> 
+  ); 
+};
+
+function App() { 
+  return ( 
+    <Main  
+      msg="I passed through the Header and the Wrapper and I reached the Button component"  
+    /> 
+  ); 
+}; 
+
+export default App;
+```
+
+## State Management:
+While passing props helps to manage states, it is like taking a bus and going through each stop before you get off at the end. In comparison, using the context API is like teleporting to your destination instantly. It's a way to bypass the redundant passing of data through multiple levels of components.
+
+![Screenshot 2022-12-28 144356](https://user-images.githubusercontent.com/67701001/209814193-11f338f6-529c-4522-a8ed-f1d3c4eadb6f.png)
+
+The distinction between stateful and stateless components is that a stateful component holds states as internal data and its state changes based on the way that the app is built; often as a result of user actions. A stateless component however, doesn't store states and any changes must be inherited through props. 
+
+Use stateless components when your component doesn't need to maintain its own state in order to work. Use stateful components when your component does need to maintain its own state in order to work.
