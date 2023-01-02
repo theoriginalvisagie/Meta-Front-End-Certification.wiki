@@ -104,3 +104,45 @@ export default showAnimal
 
 ## Bundling:
 Bundling is a process that takes all the imported files in an app and joins them into a single file, referred to as a _bundle_. Several tools can perform this bundling. Since, in this course, you have used the `create-react-app` to build various React apps, you will focus on webpack. This is because webpack is the built-in tool for the `create-react-app`.
+
+Webpack is a module bundler.
+
+Practically, this means that it will take various kinds of files, such as SVG and image files, CSS and SCSS files, JavaScript files, and TypeScript files, and it will bundle them together so that a browser can understand that bundle and work with it.
+
+Here is an example of the first few lines of code in a single file of a React application:
+```jsx
+import React from 'react';
+import '@atlaskit/css-reset';
+import styled from 'styled-components';
+import './index.css';
+import { ThemeProvider } from './contexts/theme';
+import { DragDropContext } from 'react-beautiful-dnd';
+import { BrowserRouter as Router, Route, Switch } from 'react-router-dom';
+import Nav from './components/Nav';
+import data from './data';
+import Loading from './components/Loading';
+```
+
+All the imported files might have their own imported files, and even those might have their imports.
+
+This means that depending on other files, all of these files can create a dependency graph. The order in which all these files are loading is essential.
+
+This is the reason you need tools like webpack.
+
+So, webpack builds a dependency graph and bundles modules into one or more files that a browser can consume.
+
+While it is doing that, it also does the following: 
+
+ - It converts modern JS code - which can only be understood by modern browsers - into older versions of JavaScript so that older browsers can understand your code. This process is known as transpiling. For example, you can transpile ES7 code to ES5 code using webpack.  
+
+ - It optimizes your code to load as quickly as possible when a user visits your web pages. 
+
+ - It can process your SCSS code into the regular CSS, which browsers can understand. 
+
+ - It can build source maps of the bundle's building blocks  
+
+ - It can produce various kinds of files based on rules and templates. This includes HTML files, among others. 
+
+Another significant characteristic of webpack is that it helps developers create modern web apps.
+
+In **development** mode, webpack bundles your files and optimizes your bundles for updates and in **production** mode, webpack bundles your files so that they are optimized for speed.
