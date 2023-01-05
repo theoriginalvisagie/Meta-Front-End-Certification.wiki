@@ -23,3 +23,6 @@
  - [React Components](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/13-React-Components)
  - [Data And State](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/14-Data-And-State)
  - [Types Of Navigation](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/15-Types-Of-Navigation)
+
+# Course 6: Advanced React:
+ - [Components](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/16-Components)
