@@ -52,3 +52,60 @@ Because React is fast by default and designed with out-of-the-box performance in
 ![Screenshot 2023-01-08 163038](https://user-images.githubusercontent.com/67701001/211201874-b82f7e6c-39c6-43ba-964a-a22c5b84dbdf.png)
 
 Keys are identifier's that help React to determine which items have changed or added or are removed. They also instruct how to treat a specific element when an update occurs and whether its internal state should be preserved or not. The general rule of thumb with keys is to use a stable identifier that is unique among its siblings. This allows React to reuse as many elements from the list as possible, avoiding unnecessary recreations, especially when their content is exactly the same and the only thing that has changed is their position in the list.
+
+# Forms:
+
+From simple email inputs and subscribing to newsletters, to more complex forms such as creating an account on your favorite social media platform , forms are everywhere.
+
+## Controlled Components:
+
+Controlled components are a set of components that offer a declarative application programming interface or API to enable full control of the state of form elements at any point in time using React state. Rather than relying on the native state from DOM elements, the React state is made the single source of truth, controlling the displayed value of your form elements at all times.
+
+The way you perform this state delegation is via the value prop. Value is a special property, the React added to most of the form elements to determine the input content at any point in time during the render life cycle. 
+
+The `onChange` callback receives an event parameter, which is an event object representing the action that just took place similar to events on DOM elements.
+
+Controlled inputs accept their current value as a prop and a callback to change that value. That implies that the value of the input has to live in the React state somewhere. Typically, the component that renders the input (like a form component) saves that in its state:
+```jsx
+const Form = () => { 
+ const [value, setValue] = useState(""); 
+
+ const handleChange = (e) => { 
+   setValue(e.target.value) 
+ } 
+
+ return ( 
+   <form> 
+     <input 
+       value={value} 
+       onChange={handleChange} 
+       type="text" 
+     /> 
+   </form> 
+ ); 
+}; 
+```
+
+here are some specific form inputs that are always uncontrolled, like the file input tag. 
+
+In React, an `<input type="file" />` is always an uncontrolled component because its value is read-only and can't be set programmatically. 
+```jsx
+const Form = () => { 
+ const fileInput = useRef(null); 
+
+ const handleSubmit = (e) => { 
+   e.preventDefault(); 
+   const files = fileInput.current.files; 
+   // Do something with the files here 
+ } 
+
+ return ( 
+   <form onSubmit={handleSubmit}> 
+     <input 
+       ref={fileInput} 
+       type="file" 
+     /> 
+   </form> 
+ ); 
+}
+```
