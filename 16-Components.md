@@ -109,3 +109,20 @@ const Form = () => {
  ); 
 }
 ```
+
+# React Context:
+
+If we want to understand props and state in react, imagine you have multiple buildings for a restaurant franchise. The blueprints for the new locations are react components, whereas the specific configurations for each location are what react props and state represent.
+
+## Props & State:
+Props and state are both plain JavaScript or JS objects that React uses to hold information. **Props** get passed to the component like parameters in a function where as **state** is managed within the component like variables declared within a function. Both props and state _trigger_ a render update.
+
+How do we know when to use state and when to use props? The rule of thumb is that if a component needs to alter one of its attributes at some point in time, that attributes should be part of its state. Otherwise it should just be a prop for that component. 
+
+Components can be stateless or stateful. _Stateless_ components have only props and no state, _stateful_ components have both props and state.
+
+![Screenshot 2023-01-12 140007](https://user-images.githubusercontent.com/67701001/212061224-d7c9d81e-71dd-44a5-abd6-bf3668b08324.png)
+
+## Context:
+
+A big problem we face as developers is _prop drilling_. Prop Drilling is when you have to pass information down the tree to child components even though some of them won't need that data. The way React has solved this problem is by introducing the context application programming interface or **API**. Context provides an alternative way to pass data through the component tree without having to pass props down manually at every level. It is the right tool when you need to share data that can be considered global for a tree of React components.
