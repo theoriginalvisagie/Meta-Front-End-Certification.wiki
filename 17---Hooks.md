@@ -63,7 +63,7 @@ Now, let’s use a more complex object to update state.
 The state object now has two properties: greet and location.
 
 The intention of this update is to demonstrate what to do when only a specific property of the state object is changing, while keeping the remaining properties unchanged:
-``jsx
+```jsx
 import { useState } from "react"; 
  
 export default function App() { 
@@ -89,4 +89,5 @@ export default function App() {
   ); 
 } 
 ```
+
 The reason this works is because it uses the previous state, which is named prevState, and this is the previous value of the greeting variable. In other words, it makes a copy of the prevState object, and updates only the place property on the copied object.
