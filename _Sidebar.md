@@ -19,10 +19,11 @@
  - [HTML In Depth](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/11-HTML-In-Depth)
  - [Interactive CSS](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/12-Interactive-CSS)
 
-# Course 5: React Basics
+# Course 5: React Basics:
  - [React Components](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/13-React-Components)
  - [Data And State](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/14-Data-And-State)
  - [Types Of Navigation](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/15-Types-Of-Navigation)
 
-# Course 6: Advanced React
+# Course 6: Advanced React:
  - [Components](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/16-Components)
+ - [Hooks](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/17---Hooks)
