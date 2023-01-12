@@ -26,3 +26,4 @@
 
 # Course 6: Advanced React:
  - [Components](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/16-Components)
+ - [Hooks]()
