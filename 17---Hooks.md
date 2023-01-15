@@ -226,3 +226,126 @@ Very often, the response from fetching third-party data might fail, or be delaye
 ```
 
 # Advanced Hooks:
+
+The `useState` hook does have its limitations. For example, the `useState` hook may become cumbersome if you have complex state logic that involves multiple sub-values or when the next state depends on the previous one. In these situations they `useReducer` hook can provide a much better alternative.
+
+## useReducer Hook: 
+
+We can think of the `useReducer` as a superpower `useState`. They `useState` hook starts with an initial state, but they `useReducer` hook gets a reducer function in addition to the initial state. This is beneficial because the reducer functions second argument is the action object. This object has multiple type values, and based on each of these types values, you can invoke the dispatch function to perform a specific operation. 
+
+If we where to take an expanse tracker as an example this is how we would go about it.
+
+```jsx
+import { useReducer } from 'react';
+import './App.css';
+
+const reducer = (state, action) => {
+  if(action.type == 'buy_ingredients') return {money: state.money - 10};
+  if(action.type == 'sell_a_meal') return {money: state.money + 10};
+  return state;
+}
+
+function App() {
+  const initializeState = {money: 100};
+  const [state, dispatch] = useReducer(reducer, initializeState);
+
+  return (
+    <div className="App">
+      <h1>Wallet: {state.money}</h1>
+      <div>
+        <button onClick={() => dispatch({type:'buy_ingredients'})}>Buy</button>
+        <button onClick={() => dispatch({type:'sell_a_meal'})}>Sell</button>
+      </div>
+    </div>
+  );
+}
+
+export default App;
+```
+
+The reducer function takes in the previous state and an action and returns the new state. The action type determines the specific action of the reducer. This accepts an object literal with a single property called type set to a matching action datatype whose behavior is defined inside the reducer function. With `useReducer`, you can define more types as many as you need.
+
+## useState vs useReducer
+The useState hook is best used on less complex data.
+
+While it's possible to use any kind of a data structure when working with useState, it's better to use it with primitive data types, such as strings, numbers, or booleans.
+
+The useReducer hook is best used on more complex data, specifically, arrays or objects.
+
+While this rule is simple enough, there are situations where you might be working with a simple object and still decide to use the useState hook.
+
+Such a decision might stem from the simple fact that working with useState can sometimes feel easier than thinking about how the state is controlled when working with useReducer.
+
+## Custom Hooks:
+In essence, hooks give you a repeatable, streamlined way to deal with specific requirements in your React apps. For example, the `useState` hook gives us a reliable way to deal with state updates in React components.
+
+A custom hook is simply a way to extract a piece of functionality that you can use again and again. Put differently, you can code a custom hook when you want to avoid duplication or when you do not want to build a piece of functionality from scratch across multiple React projects. By coding a custom hook, you can create a reliable and streamlined way to reuse a piece of functionality in your React apps.
+
+```jsx
+import { useState } from "react"; 
+ 
+function App() { 
+  const [count, setCount] = useState(0); 
+ 
+  function increment() { 
+    setCount(prevCount => prevCount + 1) 
+  } 
+ 
+  return ( 
+    <div> 
+      <h1>Count: {count}</h1> 
+      <button onClick={increment}>Plus 1</button> 
+    </div> 
+  ); 
+} 
+ 
+export default App; 
+```
+
+This is a simple app with an h1 heading that shows the value of the count state variable and a button with an onClick event-handling attribute which, when triggered, invokes the increment() function.
+
+The hook will be simple too. It will console log a variable's value whenever it gets updated.
+
+A custom hook needs to have a name that begins with use.
+
+Because the hook in this example will be used to log values to the console, let’s name the hook `useConsoleLog`.
+
+First, you’ll add it as a separate file, which you can name `useConsoleLog.js`, and add it to the root of the src folder, in the same place where the `App.js` component is located.
+
+Here's the code of the useConsoleLog.js file:
+```jsx
+import { useEffect } from "react";
+
+function useConsoleLog(varName) {
+  useEffect(() => {
+    console.log(varName);
+  }, [varName]);
+}
+
+export default useConsoleLog;
+```
+
+The `useConsoleLog` hook can be imported as follows: `import useConsoleLog from "./useConsoleLog";`.
+
+```jsx
+import { useState } from "react";
+import useConsoleLog from "./useConsoleLog";
+
+function App() {
+  const [count, setCount] = useState(0);
+  useConsoleLog(count);
+
+  function increment() {
+    setCount(prevCount => prevCount + 1);
+  }
+
+  return (
+    <div>
+      <h1>Count: {count}</h1>
+      <button onClick={increment}>Plus 1</button>
+    </div>
+  );
+}
+
+export default App;
+```
