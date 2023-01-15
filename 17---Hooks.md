@@ -91,3 +91,67 @@ export default function App() {
 ```
 
 The reason this works is because it uses the previous state, which is named prevState, and this is the previous value of the greeting variable. In other words, it makes a copy of the prevState object, and updates only the place property on the copied object.
+
+## Side Effects:
+
+A side effect is something that makes a function impure. Functions can be classified as pure and impure, simply put pure functions don't have side effects.
+
+A **pure** function should receive specific input. That is a specific parameter will always return the exact same output. No matter how many times it gets invoked.
+
+An **impure** function will perform a side effect. That means it will do things such as invoke console log, invoke, fetch or invoke browsers geolocation functionality.
+
+The question then comes, how do we deal with impure functions? We can do this by using the `useEffect` hook. Consider the following code:
+```jsx
+import {useEffect} from 'react';
+
+function ShoppingCart(props){
+  const total = props.count * porps.price;
+
+  useEffect(function() {
+    console.log(total);
+  }, [])
+
+  return <h1>Total: {total}</h1>
+}
+```
+
+First, we need to import the `useEffect` hook from react the `useEffect` hook works by accepting two parameters. The first is a callback function. The second parameter is an array. This array can be kept empty which is perfectly valid while the syntax is valid. 
+
+We can simplify the `useEffect` block of code as follows:
+```jsx
+useEffect(() => console.log(total), []);
+```
+
+The code you place inside the `useEffect` hook always runs after your component mounts or, in other words, after React has updated the DOM. By default, if no second argument is provided to the `useEffect` function, the effect will run after every render. However, that may cause performance issues.
+
+In the below example, the integer variable version is passed as the second parameter. That means that the effect will only be re-run if the version number changes between renders:
+```jsx
+useEffect(() => { 
+  document.title = `Little Lemon, v${version}`;
+}, [version]); // Only re-run the effect if version changes 
+```
+
+Some side effects may need to clean up resources or memory that is not required anymore, avoiding any memory leaks that could slow down your applications.
+
+For example, you may want to set up a subscription to an external data source. In that scenario, it is vital to perform a cleanup after the effect finishes its execution.
+
+How can you achieve that? In line with the previous point of splitting the code based on what it is doing, the useEffect hook has been designed to keep the code for adding and removing a subscription together, since it’s tightly related. 
+
+If your effect returns a function, React will run it when it’s time to clean up resources and free unused memory.
+
+```jsx
+function LittleLemonChat(props) { 
+  const [status, chatStatus] = useState('offline'); 
+
+  useEffect(() => { 
+    LemonChat.subscribeToMessages(props.chatId, () => setStatus('online')) 
+
+    return () => { 
+      setStatus('offline'); 
+      LemonChat.unsubscribeFromMessages(props.chatId); 
+    }; 
+  }, []); 
+
+  // ... 
+} 
+```
