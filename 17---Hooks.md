@@ -155,3 +155,74 @@ function LittleLemonChat(props) {
   // ... 
 } 
 ```
+
+## The Rules Of Hooks:
+
+There are a few basic rules to hooks that you need to be aware of and follow in your React apps. The four main rules of hooks are as follows.
+
+1. You should only call hooks from a React component function.
+2. You should only call hooks at the top level of a React component function.
+3. You are allowed to call multiple state hooks or effect hooks inside a component.
+4. Always make these multiple hook calls in the same sequence.
+
+## Fetching Data:
+
+The `Fetch` function is a very useful tool, but there are some important things that you need to understand before you start using them.
+
+Fetch is used to make a server requests to retrieve some JSON data from it. Fetch API is a set of functionalities that we have at our disposal to use in JavaScript to make such a server request. The problem with this approach is that the next step cannot start before the previous one is finished. That's what's known as single-threaded execution. Since JavaScript is not at all equipped to multitask, a way to go around this issue is as follows:
+
+1. Gets details
+2. Sends for processing
+> a - Clerk weighs package
+> b - Pastes stamp
+> c - Charges service fees
+> d - Package back to office
+3. Next customer
+4. Receives completed results as per point 2
+5. Repeats for next customer
+
+Essentially, this delegation of duties is what's referred to as asynchronous JavaScript. The fetch function is what's known as a façade function. Meaning it's a function that looks like it's part of JavaScript, but actually it is just a way for me to call a browser API from JavaScript. 
+
+Being a side-effect, you need to use the useEffect hook to deal with using the Fetch API calls in React.
+
+To understand what that entails, let us explore it with a code example where a component is fetching some data from an external API to display information about a cryptocurrency.
+```jsx
+import { useState, useEffect } from "react"; 
+ 
+export default function App() { 
+  const [btcData, setBtcData] = useState({}); 
+  useEffect(() => { 
+    fetch(`https://api.coindesk.com/v1/bpi/currentprice.json`) 
+      .then((response) => response.json()) 
+      .then((jsonData) => setBtcData(jsonData.bpi.USD)) 
+      .catch((error) => console.log(error)); 
+  }, []); 
+ 
+  return ( 
+    <> 
+      <h1>Current BTC/USD data</h1> 
+      <p>Code: {btcData.code}</p> 
+      <p>Symbol: {btcData.symbol}</p> 
+      <p>Rate: {btcData.rate}</p> 
+      <p>Description: {btcData.description}</p> 
+      <p>Rate Float: {btcData.rate_float}</p> 
+    </> 
+  ); 
+} 
+```
+
+This example shows that in order to fetch data from a third party API, you need to pass an anonymous function as a call to the useEffect hook. The code above emphasizes the fact that the `useEffect` hook takes two arguments, and that the first argument holds the anonymous function, which, inside its body, holds the data fetching code.
+
+Very often, the response from fetching third-party data might fail, or be delayed. That's why it can be useful to provide different renders, based on whether or not the data has been received.
+```jsx
+ return someStateVariable.length > 0 ? ( 
+    <div> 
+      <h1>Data returned:</h1> 
+      <h2>{someStateVariable.results[0].price}</h2> 
+    </div> 
+  ) : ( 
+    <h1>Data pending...</h1> 
+  ); 
+```
+
+# Advanced Hooks:
