@@ -146,3 +146,41 @@ function App() {
 
 export default App;
 ``` 
+
+## Spread Operator:
+The spread operator(`...`) is one of the coolest additions to the JavaScript language. Thanks to the spread operator, which is represented by three dots. Common operations that previously required a bit more code like cloning an object or array are now so much simpler. 
+
+Let's imagine we want to build a button component and then reuse it wherever we need. However, a button presents dozens of different properties for customization. Instead of having to specify each of them manually, the spread operator can be used to forward all of them without typing each one manually. React embraces this operator at its core when it comes to props. 
+
+The spread operator can be applied to different data types in JavaScript such as arrays, objects and even strings.
+
+Copying and merging objects are the two main operations you may perform with these operators. For a simple copy of an object, this is the syntax required:
+```js
+const order = {
+  id: 1,
+  username: "John Doe",
+  item: "pizza",
+  prince: "30.00"
+}
+
+const orderCopy = {...order};
+
+const orderAmend = {
+  ...order,
+  item: "Burger",
+};
+```
+
+In React we can do the following:
+```jsx
+function OrderList(){
+  const order = {
+    id: 1,
+    username = "John Doe",
+    item: "Pizza",
+    price: "30.00"
+  };
+
+  return <Order {...order} />
+}
+```
