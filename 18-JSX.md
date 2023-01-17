@@ -36,3 +36,47 @@ Containment refers to the fact that some components don't know their children ah
 ### Specialization:
 
 Specialization defines components as being special cases of other components.
+
+## Children:
+
+In JSX expressions, the content between an opening and closing tag is passed as a unique prop called children. There are several ways to pass children, such as rendering string literals or using JSX elements and JavaScript expressions. It is also essential to understand the types of JavaScript values that are ignored as children and don’t render anything.
+
+A React component can also return a bunch of elements without wrapping them in an extra tag. For that, you can use React Fragments either using the explicit component imported from React or empty tags, which is a shorter syntax for a fragment. 
+```jsx
+return (
+  <React.Fragment>
+    <li>Pizza margarita</li>
+    <li>Pizza diavola</li>
+  </React.Fragment>
+);
+
+return (
+  <>
+    <li>Pizza margarita</li>
+    <li>Pizza diavola</li>
+  </>
+);
+```
+
+You can pass any JavaScript expression as children by enclosing it within curly braces, {}. The below expressions are identical:
+```jsx
+function Dessert(props) {
+  return <li>{props.title}</li>;
+}
+
+function List() {
+  const desserts = ['tiramisu', 'ice cream', 'cake'];
+  return (
+    <ul>
+      {desserts.map((dessert) => <Item key={dessert} title={dessert} />)}
+    </ul>
+  );
+}
+```
+
+## Manipulating Children:
+
+React children is one of the special props all your components have implicitly that along with the react composition model, enables a new paradigm of component design. We can go even further and transform our children's elements in any way, shape, or form.
+
+Imagine we have an app that racks the incoming orders of customers to a restaurant. We want to display these incoming orders in a specific way. We can do this by using two of Reacts API's, `React.cloneElement` and `React.children`. 
+
