@@ -80,3 +80,69 @@ React children is one of the special props all your components have implicitly t
 
 Imagine we have an app that racks the incoming orders of customers to a restaurant. We want to display these incoming orders in a specific way. We can do this by using two of Reacts API's, `React.cloneElement` and `React.children`. 
 
+### React.cloneElement:
+
+This is part of the react top-level API and it's used to manipulate and transform elements. Top-level API refers to the way you would import those functions from the react package.
+
+`React.cloneElement(element, [props])` effectively clones and returns a new copy of a provided element. The first argument is the react element you would like to clone, and the second argument is the prompts that will be added and merged with the original props passed into the component. 
+
+This API is useful to allow a parent to perform the following operations;
+- modify children properties
+- add to children properties 
+- extend the functionality of children components
+
+```jsx
+const buttonElement = {
+  type: SubmitButton,
+  props: {
+    color: "green",
+    children: "Submit!"
+  },
+};
+
+const output = React.cloneElement(buttonElement, {disabled: false});
+```
+
+### React.children:
+
+This provides utilities for dealing with the `props.children` data structure. The most important method is the map function. `React.children.map` is very similar to the map function from arrays and invokes a function in every child contained within its children prop, performing a transformation and returning a new element.
+
+```jsx
+import './App.css';
+
+const Row = ({children}) => {
+
+  const childStyle = {
+    marginLeft: `${spacing}px`,
+  };
+
+  return (
+    <div className='Row'>
+      {React.Children.map(children, (child, index) => {
+        return React.cloneElement(child, {
+          style: {
+            ...child.props.style,
+            ...(index > 0 ? childStyle : {})
+          }
+        });
+      })}
+    </div>
+  );
+};
+
+function App() {
+  return (
+    <div className='App' >
+      <Row spacing={32}>
+        <p>Pizza Maaragarita</p>
+        <p>2</p>
+        <p>305</p>
+        <p>10:30</p>
+        <p>John</p>
+      </Row>
+    </div>
+  );
+}
+
+export default App;
+``` 
