@@ -21,3 +21,18 @@ What are the steps involved when there is a new change in your UI?
 4. Based on that difference, it will apply the minimum number of changes to the underlying DOM nodes in order to process the update.
 
 ![Screenshot 2023-01-17 115135](https://user-images.githubusercontent.com/67701001/212865999-29ca38f3-6edf-46bb-affa-21f6cc144416.png)
+
+
+## Component composition with children:
+
+When designing React components, one of the most important properties developers tend to overlook is the children prop. The children prop which is a special property all components have, is the foundation for the React powerful composition model.
+
+There are two main features that enable component composition; containment and specialization.
+
+### Containment:
+
+Containment refers to the fact that some components don't know their children ahead of time. This is especially common for components like a sidebar or a dialog, where they delimit a specific area in your UI to contain other elements.
+
+### Specialization:
+
+Specialization defines components as being special cases of other components.
