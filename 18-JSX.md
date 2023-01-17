@@ -184,3 +184,32 @@ function OrderList(){
   return <Order {...order} />
 }
 ```
+
+# Reusing Behavior:
+
+When building React applications, you will find yourself creating some generic functionality that is not related to the applications business logic and that is needed in many places. For example, think about managing different permission roles, handling errors, or even logging. They are all required for any application, but are not necessary from the business point of view. This group of functionality is what falls into the category of cross-cutting concerns.
+
+## Cross-cutting Concerns:
+
+A higher-order component also known as a HOC is an advanced pattern that emerges from React's compositional nature. Specifically, a higher-order component is a function that takes a component and returns a new component. Whereas a component transforms props into UI, a higher-order components transforms a component into another component. 
+```jsx
+const EnhancedComponent = higherOrderComponent(WrappedComponent);
+```
+
+HOC adds features to a component. In other words, it enhances it. That's why they shouldn't drastically alter their original contract. Instead, the component returned from a HOC is expected to have a similar interface to the wrapped component.
+
+HOCs should spread and pass through all the props that are unrelated to their specific concern, helping ensure that HOCs are as flexible and reusable as possible, as demonstrated in the example below:
+```jsx
+const withMousePosition = (WrappedComponent) => {
+  const injectedProp = {mousePosition: {x: 10, y: 10}};
+
+  return (originalProps) => {
+    return <WrappedComponent injectedProp={injectedProp} {...originalProps} />;
+  };
+};
+```
+
+The most common signature for HOCs uses a functional programming pattern called "currying" to maximize function composition. This signature is used extensively in React libraries, such as [React Redux](https://react-redux.js.org/api/connect), which is a popular library for managing state in React applications.
+```jsx
+const EnhancedComponent = connect(selector, actions)(WrappedComponent);
+```
