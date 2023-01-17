@@ -213,3 +213,9 @@ The most common signature for HOCs uses a functional programming pattern called 
 ```jsx
 const EnhancedComponent = connect(selector, actions)(WrappedComponent);
 ```
+
+## Render Props:
+
+There are several tools you can use to share code between react components. We are going to look at the render props pattern.
+
+The render props technique is so appropriately named that it's almost self explanatory. It's about using a prop called render with a particular attribute that it has to be a function. To be more precise, a component with a render prop takes a function that returns a react element and calls that function inside its render logic.
