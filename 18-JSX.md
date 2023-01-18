@@ -221,3 +221,40 @@ There are several tools you can use to share code between react components. We a
 The render props technique is so appropriately named that it's almost self explanatory. It's about using a prop called render with a particular attribute that it has to be a function. To be more precise, a component with a render prop takes a function that returns a react element and calls that function inside its render logic.
 
 # React Testing Library:
+
+How could we guarantee that the app we created works as intended? Well, we may choose to rely on our methodical ability to manually interact with all the different parts of the application, ensuring the app is fully functional. However, manually testing every new incremental change we'd like to make is likely to be tedious, error-prone, and time-consuming, especially as your app grows in complexity.
+
+## Testing:
+
+What are the best practices we need to keep in mind when writing your tests? 
+
+1. Our tests need to avoid including implementation details of our components.
+2. The more our test resemble the way our software is used, the more confidence they can give us.
+3. We also want out tests to be maintainable in the long run.
+
+React uses two tools to endorse our tests, Jest and the React testing library.
+
+Jest is a JavaScript test runner that lets you access an artificial DOM called JSDOM. While JSDOM is only an approximation of how the browser works, it is often good enough for testing React components. Jest provides a good iteration speed combined with powerful features like mocking modules, so you can have more control over how the code executes. 
+
+The second tool is React Testing Library, which is a set of utilities that let you test React components without relying on their implementation details. React Testing Library has been designed to fulfill all the best practices highlighted before, so that you get a well-configured testing environment out of the box, and are able to focus on the business logic your tests need to run assertions on.
+
+When you start a new project with Create React app, you already get both Jest and React testing library pre-installed by default. Plus both tools are already pre-configured, and there's an example test file in your root folder called `app.test.js`.
+
+```jsx
+import {render, screen} from '@testing-library/react';
+import App from './App';
+
+test("renders a link that points to a url", () => {
+  render(<App />);
+  const linkElement = screen.getByText("Our Restaurant");
+  expect(linkElement),toBeInTheDocument();
+});
+```
+
+The first thing we need to do is to import both render and screen from the React Testing Library. The render function is used to render the component we would like to test and perform assertions against.
+
+React Testing Library also exports a screen object, which is a reference to that object, and has every query prebound to it, meaning that it will automatically ask the whole document when running a search. 
+
+Jest provides the global `test()` function, which takes a text description as the first argument, and a function to compose all the steps your test needs to go through as a second argument. This function does not need to be imported since Jest injects it automatically in all your test files.
+
+The first step is to render the app component in the artificial DOM environment. Secondly, I used the screen object to create a query against the `document.body`. In this case, I am using the `getByText` utility to ask the body tag of the document if it can find an element inside with a string called Little Lemon Restaurant, and store the result of that finding in the link element object. If the search is successful, `getByText` will return the found element. Otherwise, it will return null. Finally, to complete the test, I perform an assertion asking whether the link element from the query above is present in the document, meaning whether it's currently visible on the screen. For that, the global expect function is used.
