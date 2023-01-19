@@ -28,3 +28,6 @@
  - [Components](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/16-Components)
  - [Hooks](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/17---Hooks)
  - [JSX](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/18-JSX)
+
+# Course 7: Principles of UX/UI design:
+ - [Intro to the principles of UX/UI design](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/19--Principles-of-UX-UI-design)
