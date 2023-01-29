@@ -113,3 +113,41 @@ The testing stages where we present our solution to users and get their feedback
 
 ### Build:
 The build stage is where we have listened to users empathize with them and aim to solve their needs through iterative design techniques. We've watched them use our product and have tweeted to make it easier and more intuitive. Now it's time to build, ensuring we follow these steps can help ensure us what we are going to build, a product that addresses the needs of our users and offers a great user experience.
+
+## What is UI?
+
+To interface with something means interacting or communicating with it. You can interface with other humans and you can interface with computers and applications. People do it every day to communicate with colleagues and friends by email and text messages or with technology, for example, a printer by changing its settings and interfacing with a barista while they interact with a machine to make a coffee. 
+
+A graphical user interface or GUI presents interactive visual components people can interact with on-screen to communicate with technology. For consistency, we refer to it as a UI. The information and how it is laid out, the icons, colors, text, shapes, and information that is all the UI.
+
+## Types of digital design:
+
+As design takes on new forms, its terminology has grown exponentially. Therefore, it's essential to have a better understanding of the design discipline. Before further exploring design in UX/UI, let's first clarify where they lie within the design spectrum. 
+
+![image](https://user-images.githubusercontent.com/67701001/215320035-5edc4c91-8e2a-4d6a-81b7-7daee4e42e71.png)
+
+In the design spectrum, there are four types of design. First, there are Service design and Customer Experience design, which are typically analog. Then, there are User Experience design and User Interface design, which are generally digital.
+
+### Service design:
+Service design is all-encompassing. It takes into account all points of contact between a company and its customers, whether analog or digital. It defines the complete service.
+
+### Customer Experience design:
+Customer Experience, or CX, is concerned with the customer experience with a particular service or brand and thus designs all interactions between the service provider and the customer. 
+
+### User Experience design:
+While CX focuses on interactions between the customer and the brand, UX (or User Experience) focuses on all interactions between the user and the specific touchpoint. UX design is mainly associated with the digital world, but in theory, it is in charge of the entire experience across all touchpoints (both digital and analog). UX design is NOT about visuals. It focuses on the overall feel of the experience. 
+
+### User Interface design:
+User Interface design (or UI Design) looks into the pixel-perfect designs of digital interfaces, their usability, conversion, look and feel, and more. There are many components for digital designers to consider, but User Experience is key. It provides a solution to people's problems in order to achieve business goals.
+
+![image](https://user-images.githubusercontent.com/67701001/215320144-0cb5ed10-eba5-4683-b75d-a499fbd741a8.png)
+
+### User-centered design:
+User-centered design (UCD) is an iterative process in which the needs, wants, and limitations of the end users of a product are considered at each stage of the design process. The closeness and frequent interaction that results from keeping the end user at the center of every stage of the product development process will allow you to understand your user more thoroughly.
+
+### Design thinking:
+In reality, design thinking is a process for solving creative problems. Process and creativity are two words that may appear at odds with one another. A process is about following steps and rules, and creativity is more whimsical and spontaneous.
+
+![image](https://user-images.githubusercontent.com/67701001/215320226-db9f87f8-68c5-42fa-8aad-ee1f374b9e87.png)
+
+
