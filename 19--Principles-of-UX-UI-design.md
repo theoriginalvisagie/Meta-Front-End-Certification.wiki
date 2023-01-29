@@ -159,4 +159,4 @@ User interviews are an effective approach to learning more about how and what yo
 
 ![Screenshot 2023-01-29 at 19 19 57](https://user-images.githubusercontent.com/67701001/215344129-53641611-4c94-4286-8c21-4d01bbb54aa9.png)
 
-
+A customer journey map is a graphical representation of how a customer interacts with your brand at various stages. These visuals tell a story about how a customer moves through and experiences each interaction phase. Touchpoints and moments of truth, as well as potential customer feelings, such as frustration or confusion, should be included in your customer journey map. You should also include any actions you want the customer to take.
