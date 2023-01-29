@@ -44,3 +44,51 @@ Good usability needs to consider errors. What if a user makes a mistake? The des
 Is the website pleasant or satisfying to use? Do users enjoy using it? Is it easy to use?
 
 Measuring user satisfaction is not an easy task. However, you know how it feels when you use an intuitive and well-designed product. It helps to think about the usability, quality components at all stages of your design.
+
+## Artifacts:
+Artifacts are documents that design teams create to gather, organize and present information throughout the UX process. Below are a couple of artifacts that designers use during the designing process:
+
+### User Personas:
+A user persona is a model or character that portrays a possible user of your website or app. Personas aid the design team in focusing on the end users while designing a product. They are essential to the software development process's user experience research stage. Personas help a product team constantly focus on their target users, ensuring that the designed product fits their needs and requirements. 
+
+Developing user personas helps determine the range of users, their age group, sociometric position etc. User research is the first step in creating a user persona. UX designers can understand users' behavior and motivations by observing them and designing accordingly.
+
+There are a couple of ways we can gather this data:
+- Conducting customer interviews: _Interview at least five people._
+- Making assumptions: _ make sure to back them up later with research._
+- Web analytics: _excellent resource for quantitative data_
+
+Once your research is complete, you divide the information into customer persona groups which will then be consolidated into single-user personas, concentrating on the primary needs of the most important user group and one significant pain point.
+
+![Screenshot 2023-01-29 103735](https://user-images.githubusercontent.com/67701001/215315025-393095bf-6d3f-4e38-b9a8-7ed76f889814.png)
+
+### User stories:
+A user story is a brief statement or abstract that describes the user and their need or goal. It establishes who the user is, what they require, and why they require it. Each user persona typically has one user story. User stories usually adhere to a straightforward template:
+
+As a (type of user), I want (a goal) for (some reason):
+- Type of **user**: This is the end-user or the user's role in the application software. For example:_ "As an online banking customer."_
+- A **goal**: This is the action taken by the user on the application software. For example: _"I want to add a payee to my account. _
+- Some **reason**: - The outcome or desired value the user expects from the action performed. For example: _"so that I can transfer money to the payee."_
+
+ In this example, the user story is:
+"As an _online banking_ customer, I want to _add a payee to my account_, so I can _transfer money to the payee_."
+
+### Scenarios:
+A scenario is a situation that depicts how users interact with our website or app. Scenarios describe the user's motivations for being there (their task or goal) and a question they need to be answered. They also suggest possible ways to achieve these goals. A scenario could describe how the user transfers money to a payee using a mobile device on his way to work.
+
+Scenario mapping is the first step in scenario planning. The design team, developers, and product owners gather to discuss ideas and design a plan centered on their user personas
+
+### Storyboards:
+A storyboard is a visual representation of how a user will interact with a product. Designers can create different storyboards: sketches, illustrations and screenshots, slideshows and animations, or live demos. Here's a sketched storyboard example: 
+
+![image](https://user-images.githubusercontent.com/67701001/215315152-0c8d64de-5aec-461d-a791-2ae7ff308ddd.png)
+
+Storyboarding is an excellent method for visually communicating design concepts to teams, stakeholders, and end users. Visualizing a design idea with an interactive storyboard, like high-fidelity prototypes closely resembling the final product, will help the audience remember, empathize, and connect with it.
+
+To create a storyboard, set the scene by defining:
+
+- Your persona
+- The environment (where the persona is)
+- The plot (what they want to achieve). 
+
+Then you begin to sketch out the basic idea for each scene and build it up with as many interactions as you want. 
