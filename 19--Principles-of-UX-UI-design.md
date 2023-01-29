@@ -2,7 +2,7 @@
 
 UX and UI are all about people. Everyone wants to experience the latest technology, but they don't want to spend too much time or strain their already busy minds' doing so. Therefore, if you want a website to be successful, it is crucial to get both correct.
 
-## What is UX?
+# What is UX?
 
 UX means user experience. It includes everything related to all the interactions that a user has with a company, its services and products.
 
@@ -114,7 +114,7 @@ The testing stages where we present our solution to users and get their feedback
 ### Build:
 The build stage is where we have listened to users empathize with them and aim to solve their needs through iterative design techniques. We've watched them use our product and have tweeted to make it easier and more intuitive. Now it's time to build, ensuring we follow these steps can help ensure us what we are going to build, a product that addresses the needs of our users and offers a great user experience.
 
-## What is UI?
+# What is UI?
 
 To interface with something means interacting or communicating with it. You can interface with other humans and you can interface with computers and applications. People do it every day to communicate with colleagues and friends by email and text messages or with technology, for example, a printer by changing its settings and interfacing with a barista while they interact with a machine to make a coffee. 
 
@@ -149,5 +149,14 @@ User-centered design (UCD) is an iterative process in which the needs, wants, an
 In reality, design thinking is a process for solving creative problems. Process and creativity are two words that may appear at odds with one another. A process is about following steps and rules, and creativity is more whimsical and spontaneous.
 
 ![image](https://user-images.githubusercontent.com/67701001/215320226-db9f87f8-68c5-42fa-8aad-ee1f374b9e87.png)
+
+# User-centered Design:
+
+After we have decided to build a website for a restaurant, we sit down with 5 potential users and interview them. This information gathering is called user research. It gives you valuable information into your customer experience as they order food and make reservations online. In other words, it helps determine who the user is.
+
+## Who Is Your User?
+User interviews are an effective approach to learning more about how and what your users think and what their goals are. If you design without conducting user research, you end up making assumptions about your customers, which may cause your product to fail. Something that may seem logical to you and your experience and at the time of creation may prove unusable to another person. We can illustrate your participants experiences through a customer journey map. It presents the steps someone takes to complete a task. You can identify their emotions along the steps as you track the UX goals. Below is an example of a customer journey map.
+
+![Screenshot 2023-01-29 at 19 19 57](https://user-images.githubusercontent.com/67701001/215344129-53641611-4c94-4286-8c21-4d01bbb54aa9.png)
 
 
