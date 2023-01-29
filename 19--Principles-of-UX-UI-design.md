@@ -92,3 +92,24 @@ To create a storyboard, set the scene by defining:
 - The plot (what they want to achieve). 
 
 Then you begin to sketch out the basic idea for each scene and build it up with as many interactions as you want. 
+
+## Overview of the UX process:
+The five stages of the UX process are empathize, define, ideate, prototype, test and build. It is important to keep in mind that UX is an iterative process which means you may have to go back to the previous stage to adjust and refine it.
+
+### Empathize:
+We want to listen to out customers frustrations. The key here is to understand our user's needs. From the results of this research, we can create a persona that we can then reference throughout the design process. We will also create an empathy, map a scenario and journey map to empathize more with this persona. 
+
+### Define:
+We collate and distill all of the information collected from our users and identify the key problems and needs that they are having. We also prioritize these frustrations or pain points by importance.
+
+### Ideate:
+Ideating is about generating ideas. We can do this by sketching, brainstorming, mind mapping and even handwriting notes. The key here is to keep an open mind and not commit to one specific idea and this may be iterated throughout the design process. 
+
+### Prototype:
+The prototype, which is a simulation of the final product. We have iterated and refined our ideas into a fresh new solution but we cannot assume it will work for everyone and release it just yet. We should simulate how it will behave first with a prototype, take our wire frame and flesh it out. Give it some color, put in some buttons and text and make it interactive. We can simulate a real scenario for our customers to help them achieve their required goals.
+
+### Test:
+The testing stages where we present our solution to users and get their feedback. We create a test script with some clear instructions focusing on achieving a task or tasks. Our test participants, customers in this case, interact with our prototype while trying to achieve the task at hand.
+
+### Build:
+The build stage is where we have listened to users empathize with them and aim to solve their needs through iterative design techniques. We've watched them use our product and have tweeted to make it easier and more intuitive. Now it's time to build, ensuring we follow these steps can help ensure us what we are going to build, a product that addresses the needs of our users and offers a great user experience.
