@@ -56,3 +56,7 @@ This may be useful for users who are unable or have difficulty distinguishing on
 ## Ensure That Interactive Elements Are Easily Identifiable:
 
 To make interactive elements such as links and buttons easier to identify, consider using distinct styles. This can be done by, for example, changing the appearance of links on mouse hover, keyboard focus and touch-screen activation. Ensure that the interactive elements' styles and naming are consistent throughout the website.
+
+# Form Design Best Practice:
+
+he simple fact is that analysing interactive forms in the context of usability and user goals helps you to create logical and user-centered solutions that all users are familiar with. Understanding the best practice recommendations of the simple elements that are available to developers and designers helps you to establish a way of thinking.
