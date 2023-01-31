@@ -59,4 +59,22 @@ To make interactive elements such as links and buttons easier to identify, consi
 
 # Form Design Best Practice:
 
-he simple fact is that analysing interactive forms in the context of usability and user goals helps you to create logical and user-centered solutions that all users are familiar with. Understanding the best practice recommendations of the simple elements that are available to developers and designers helps you to establish a way of thinking.
+The simple fact is that analysing interactive forms in the context of usability and user goals helps you to create logical and user-centered solutions that all users are familiar with. Understanding the best practice recommendations of the simple elements that are available to developers and designers helps you to establish a way of thinking.
+
+Form design is about creating a web form where your site visitors can enter and submit information while keeping the layout, format, user experience (UX), appearance and other factors in mind. A well-designed form improves the user experience and increases conversions, which means that you turn users into customers.
+
+Below are some best practices to implement when designing forms.
+ - Keep forms simple and straightforward
+ - Use one column
+ - Clearly label your form
+ - Sort your form fields from the simplest to the most difficult 
+ - Make use of inline form field validation 
+ - The text should be aligned to the left
+ - Do not request phone numbers
+ - Use browser auto-fill 
+ - Create mobile-friendly forms
+ - Error messages should be positive
+ - Include smart defaults
+ - For long forms, add progress bars
+ - Use reCAPTCHAs rather than CAPTCHAs 
+ - Allow users to navigate to the following form field by tab
