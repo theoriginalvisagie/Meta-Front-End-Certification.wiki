@@ -78,3 +78,11 @@ Below are some best practices to implement when designing forms.
  - For long forms, add progress bars
  - Use reCAPTCHAs rather than CAPTCHAs 
  - Allow users to navigate to the following form field by tab
+
+## Components in UI design:
+
+In simple terms a component is any part of your design that can be logically grouped which is thought of as stand alone and can be reused. Let's explore how you build a component. First you start small and build one component at a time. Then you combine components to create a more complex component and finally you build interfaces using these individual and combined components. 
+
+![Screenshot 2023-01-31 at 20 32 21](https://user-images.githubusercontent.com/67701001/215850960-012a5758-d370-4239-b3c5-ee83729a1830.png)
+
+You can create alternative components for alternative actions. This will also benefit the users if assembled well these consistent components will be aesthetically pleasing, easily learn, able and memorable.
