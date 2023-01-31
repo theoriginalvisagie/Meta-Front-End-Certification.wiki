@@ -3,8 +3,9 @@
 Design like food is subjective. What might be beautiful for someone may not suit others tastes. But just like food, there are some rules we can follow to ensure enjoyable experiences for customers. If you are mindful of these rules at the point of ideation, that means before designing, you can save yourself a lot of time.
 
 Below are two links that will expand your knowledge on good design:
-[Jakob Nielsen](https://www.youtube.com/watch?v=6Bw0n6Jvwxk)
-[Dieter Rams](https://www.youtube.com/watch?v=4Cxr2h_wE34)
+
+- [Jakob Nielsen](https://www.youtube.com/watch?v=6Bw0n6Jvwxk)
+- [Dieter Rams](https://www.youtube.com/watch?v=4Cxr2h_wE34)
 
 ## Dieter Ram's 10 Principles of Good Design:
 1. Good design is innovative
