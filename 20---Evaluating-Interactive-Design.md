@@ -86,3 +86,9 @@ In simple terms a component is any part of your design that can be logically gro
 ![Screenshot 2023-01-31 at 20 32 21](https://user-images.githubusercontent.com/67701001/215850960-012a5758-d370-4239-b3c5-ee83729a1830.png)
 
 You can create alternative components for alternative actions. This will also benefit the users if assembled well these consistent components will be aesthetically pleasing, easily learn, able and memorable.
+
+## Navigation Best Practices:
+
+There are two broad methods you can consider to make your users feel comfortable and know where they are at all times. The first one is content strategy, and the second one is information architecture.
+
+Content strategy involves presenting the content on your website in a meaningful way that will promote your products. And it helps to align your client's business and UX goals. It also assists in aligning your content around your personas and scenarios. A broad rule of thumb is to think about structuring your content under the headings of prioritisation, which is how you determine your content and its relevance to your users, next is organisation. This is the framework for grouping labeling and other related content so that users can find what matters to them. Then, presentation is how pieces of content are assembled to form what a user sees. The final one is specifications, which is the content requirements for each content piece.
