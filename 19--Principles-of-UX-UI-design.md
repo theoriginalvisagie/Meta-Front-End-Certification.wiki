@@ -160,3 +160,9 @@ User interviews are an effective approach to learning more about how and what yo
 ![Screenshot 2023-01-29 at 19 19 57](https://user-images.githubusercontent.com/67701001/215344129-53641611-4c94-4286-8c21-4d01bbb54aa9.png)
 
 A customer journey map is a graphical representation of how a customer interacts with your brand at various stages. These visuals tell a story about how a customer moves through and experiences each interaction phase. Touchpoints and moments of truth, as well as potential customer feelings, such as frustration or confusion, should be included in your customer journey map. You should also include any actions you want the customer to take.
+
+## Empathy Tools:
+
+A key tool in the empathise stage of the process is the user persona. The user persona is a fictional character profile that represents the main clientele of a company. It's a realistic model of the people you are seeking to assist. It guides designers away from making assumptions and encourages solutions, ground an empathy for this fictitious user. 
+
+One tool that we can use is an empathy map. Our user is place in the middle of the empathy map, which is divided into four quadrants describing what she says, thinks, does, and feels.
