@@ -166,32 +166,3 @@ A customer journey map is a graphical representation of how a customer interacts
 A key tool in the empathise stage of the process is the user persona. The user persona is a fictional character profile that represents the main clientele of a company. It's a realistic model of the people you are seeking to assist. It guides designers away from making assumptions and encourages solutions, ground an empathy for this fictitious user. 
 
 One tool that we can use is an empathy map. Our user is place in the middle of the empathy map, which is divided into four quadrants describing what she says, thinks, does, and feels.
-
-# Design Systems:
-
-A design system is everything that goes into creating your product, including typography, colors, icons, layouts, grids, coding standards and naming conventions. It can also be a guide on the tone of voice for your content. A style guide and documentation for developers. A design system combines all of these in a way that enables your team to develop, learn and work together.
-
-A UI kit is similar to a design system, but as its name suggests, it is limited to the elements and features that populate a user interface or UI. A UI kit still shows a systematic approach to design, for example, a typographic scale or a color system. It can list a set of buttons, menu items or components but it is not as thorough as a design system.
-
-One design system is called the astomic design that was invented by a guy called Brad Frost. This is a thought process of assembling design elements to create bigger design components and it is explained through a scientific metaphor. 
-
-Atoms are individual elements like text boxes, form inputs or links and buttons. You can think of these as HTML elements. Next you have molecules which combine atoms together. Think of an input box with a label. Inside there is a profile icon with a link on the right that says log in. To the right of that there is a button that says sign up, organisms are up next. You guessed it, organisms are groups of molecules. 
-
-![Screenshot 2023-02-01 at 17 50 59](https://user-images.githubusercontent.com/67701001/216093535-8aa12d36-e112-47c3-85bc-835836eb03a1.png)
-
-## Reusable elements:
-
-Reusable elements are advice on how to apply the elements together, which is the why and how. The image below shows what is involved in creating a design system. 
-
-![Screenshot 2023-02-01 at 17 52 43](https://user-images.githubusercontent.com/67701001/216093986-c185dc39-c131-4c45-b12c-6dde243b1bcf.png)
-
-The primary goal of a design system is to make the work of design teams easier. So, the first question is not "What should I include in my Design System?" But rather, "Who will use it and how?" Once a goal has been defined and an idea of what's already in place in the company and questions like:
-
- - What works and what doesn't? 
- - What is the teams' experience on this subject? 
- - What are the existing tools?
-
-have been addressed and answered, it will be clearer where to start compiling the design system. 
-
-
-The design system is built around components and patterns. Patterns are the building instructions that allow you to use these components logically and consistently across all products. A component, on the other hand, contains technical and functional documentation, and a pattern will provide recommendations on how to use it. A component is specified with technical and functional documentation, whereas a pattern will provide recommendations on how to use it.
