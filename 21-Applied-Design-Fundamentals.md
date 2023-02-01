@@ -43,3 +43,23 @@ Columns:
 Grids help shape and organize web design. You would not know where to put your design elements if you did not have them. We need them to create a good user experience so that a user can navigate a website and find what they need. Grids are also helpful in responsive design. While a landing page's desktop experience may use multiple columns to span text and images across, the design must be flexible enough to condense down to 2-3 columns on a tablet and 1 column on a mobile device. The mobile grid stacks like a 1 column modular grid. 
 
 ![image](https://user-images.githubusercontent.com/67701001/216007445-ec99a5a0-f432-45cf-ad6d-a01294dd57d8.png)
+
+# Rapid Prototyping:
+
+Rapid prototyping is the process of creating a fast, preliminary version that closely resembles the final product. To understand rapid prototyping, it is helpful to consider where the term originated. The phrase "rapid prototyping" comes from the manufacturing industry. Rapid prototyping is used in manufacturing to create a 3D model of a product or a single component of a product. Before mass production of the product or part, the prototype can be tested.
+
+Rapid prototyping is much faster in manufacturing than traditional prototyping, which can take months or even years. However, when it comes to creating digital products, designers should never take months or years to create and test a prototype. As a result, all digital design prototyping can be considered rapid. Prototyping tools like Figma can demonstrate the digital nature of rapid prototyping: they are designed to speed up an already quick process, allowing us to stitch together screens in minutes. 
+
+## The Rapid Prototyping Cycle:
+
+Now that you know what a rapid prototype is let us look at how to create one.
+
+ - The first step is to create what you are testing.
+ - Test it on users, stakeholders, or your team and make changes based on their feedback. 
+ - Repeat the procedure 
+
+That's the end of it! 
+
+The procedure isn't complicated, but it's incredibly beneficial.
+
+It takes a lot of time and effort to prototype an entire product repeatedly! Even for a master prototyper, the process is not quick. It is also not necessary to create an entire product from the beginning.
