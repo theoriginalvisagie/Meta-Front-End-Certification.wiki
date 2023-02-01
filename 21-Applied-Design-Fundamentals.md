@@ -18,3 +18,28 @@ The term "typeface," also known as a font family, derives from physical print an
 
 ![image](https://user-images.githubusercontent.com/67701001/216005884-def8636d-84bc-4616-8071-0512996d0def.png)
 
+## Grid Systems:
+Every web page is made up of squares and rectangles. And they are located within an encompassing grid layout. These squares and rectangles:
+
+ - Organize the content on the page
+ - Create alignment and order
+ - Create the basic structure of the user interface
+
+A grid system is a structure of invisible lines and columns to the user that hold elements and contents of a design of a webpage together. They provide designs with a consistent rhythm and limit decision-making.
+
+They are made up of:
+
+ - Columns
+ - Rows
+ - Gutters
+ - Modules 
+ - Margins 
+
+Columns:
+ - 12 on desktop,
+ - 8 on a tablet, and
+ - 4 on mobile. 
+
+Grids help shape and organize web design. You would not know where to put your design elements if you did not have them. We need them to create a good user experience so that a user can navigate a website and find what they need. Grids are also helpful in responsive design. While a landing page's desktop experience may use multiple columns to span text and images across, the design must be flexible enough to condense down to 2-3 columns on a tablet and 1 column on a mobile device. The mobile grid stacks like a 1 column modular grid. 
+
+![image](https://user-images.githubusercontent.com/67701001/216007445-ec99a5a0-f432-45cf-ad6d-a01294dd57d8.png)
