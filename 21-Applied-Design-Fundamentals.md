@@ -1,1 +1,3 @@
 # Intro
+
+First, let's cover a few concepts in Figma. They are frames, layers, and groups. Let's start with frame. In other design tools, this may be referred to as an Artboard. Think of it as a container where your design lives. Now let's define what a layer is. A layer is an object within a frame. As you add an object to a frame, a new layer will be created. The next concept to cover is a group. In a group, multiple objects can be combined, and once combined, a single top layer is created which contains all the objects. Frames and groups appear very similar. They both help organize your file by nesting layers or grouping layers together. However, frame supply a lot more functionality like independent sizing. 
