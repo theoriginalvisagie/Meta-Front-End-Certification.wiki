@@ -166,3 +166,6 @@ A customer journey map is a graphical representation of how a customer interacts
 A key tool in the empathise stage of the process is the user persona. The user persona is a fictional character profile that represents the main clientele of a company. It's a realistic model of the people you are seeking to assist. It guides designers away from making assumptions and encourages solutions, ground an empathy for this fictitious user. 
 
 One tool that we can use is an empathy map. Our user is place in the middle of the empathy map, which is divided into four quadrants describing what she says, thinks, does, and feels.
+
+# Design Systems:
+
