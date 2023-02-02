@@ -94,3 +94,17 @@ have been addressed and answered, it will be clearer where to start compiling th
 
 
 The design system is built around components and patterns. Patterns are the building instructions that allow you to use these components logically and consistently across all products. A component, on the other hand, contains technical and functional documentation, and a pattern will provide recommendations on how to use it. A component is specified with technical and functional documentation, whereas a pattern will provide recommendations on how to use it.
+
+# Prototyping:
+
+A prototype is an excellent way for you to get valuable feedback. These prototypes can be animated and shared with customers and colleagues for further testing and feedback. A prototype is an almost working model or mock-up of the product, which you use to test it with prospective users and stakeholders.
+
+How can we make our app stand out from the crowd? One method would be to include micro-animations and micro-interactions. There is a subtle distinction between micro-interactions and micro-animations. Micro-interactions begin with a trigger and progress to a set of instructions represented visually through animations. The visual output of the micro-interaction is the animation.
+
+The following are some of the primary benefits of incorporating micro-interactions into a product:
+
+ - Provide feedback on the outcome of an action,
+ - Complete a small task,
+ - Increase the feeling of direct manipulation,
+ - Assist users in seeing the outcome of their actions, and
+ - Avoiding user errors. 
