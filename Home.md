@@ -36,3 +36,4 @@
  - [Designing A UI](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/22-Designing-A-UI)
 
 # Course 8: Front-end Developer Capstone:
+ - [Project Set Up](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/23-Project-Set-Up:)
