@@ -34,3 +34,5 @@
  - [Evaluating Interactive Design](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/20---Evaluating-Interactive-Design)
  - [Applied Design Fundamentals](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/21-Applied-Design-Fundamentals)
  - [Designing A UI](https://github.com/theoriginalvisagie/Meta-Front-End-Certification/wiki/22-Designing-A-UI)
+
+# Course 8: Front-end Developer Capstone:
